@@ -14,3 +14,8 @@ The following is a list of special arguments that could help you debug problems 
 </details>
 
 <details>
+  <summary> --v </summary>
+
+      Verbose execution mode.
+
+</details>
