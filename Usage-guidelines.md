@@ -1,113 +1,291 @@
-# Mac@IBM Notification Agent Help Page
+In the follow images you can see all the customizable elements for each **UI**.
 
-## Usage: 
-`~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications [-type] [-bar_title] [-title] [-subtitle] [-icon_path] [-accessory_view_type] [-accessory_view_payload] [-main_button_label] [-main_button_cta_type] [-main_button_cta_payload] [-secondary_button_label] [-secondary_button_cta_type] [-secondary_button_cta_payload] [-tertiary_button_label] [-tertiary_button_cta_type] [-tertiary_button_cta_payload] [-help_button_cta_type] [-help_button_cta_payload] [-timeout] [-always_on_top] `
+### Pop-up
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup.png)
+### Notification banner
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banner.png)
+### Onboarding
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Onboarding%20-%20Dark%20-%201.png)
+Please see more [HERE](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow) about the Onboarding UI.
+## Syntax
+`~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications [-type] [-payload] [-bar_title] [-title] [-subtitle] [-icon_path] [-accessory_view_type] [-accessory_view_payload] [-main_button_label] [-main_button_cta_type] [-main_button_cta_payload] [-secondary_button_label] [-secondary_button_cta_type] [-secondary_button_cta_payload] [-tertiary_button_label] [-tertiary_button_cta_type] [-tertiary_button_cta_payload] [-help_button_cta_type] [-help_button_cta_payload] [-timeout] [-always_on_top]`
 
-## Arguments details:
-### -type (Mandatory): [ popup | banner ]
+The available arguments list varies based on the type of UI you're trying to show to the end user, except for the `-type` argument of course, in fact some of these are specific for the **Pop-up UI**.
+
+## Common arguments
+<details>
+  <summary> -type (Mandatory)</summary>
+
+      Value: [ popup | banner | onboarding (available from v2.0.0) ]
+
       The UI type of the notification.
+
       Example: -type popup
-### -bar_title: 
-      The bar title for the "popup" UI type. Not used for "banner" UI type.
-      Example: -bar_title "Bar Title"
-### -title: 
+
+</details>
+
+<details>
+  <summary> -payload (available from v2.0.0) </summary>
+
+      Value: "text"
+
+      The payload of the onboarding workflow.
+
+      Please see more here: https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow
+
+</details>
+
+<details>
+  <summary> -title </summary>
+
+      Value: "text"
+
       The title of the notification.
+
       Example: -title "Title"
-### -subtitle: 
+
+</details>
+
+<details>
+  <summary> -subtitle </summary>
+
+      Value: "text"
+
       The subtitle of the notification.
+
       Example: -subtitle "Subtitle"
-### -icon_path: 
-      The custom icon path defined for this notification (Available only for popup "type")
+
+</details>
+
+<details>
+  <summary> -main_button_label </summary>
+
+      Value: "text"
+
+      The label of the main button
+
+      Example: -main_button_label "Main button title"
+
+</details>
+
+<details>
+  <summary> -main_button_cta_type </summary>
+
+      Values:
+         - none: exit with the related return value;
+         - link: exit with the related return value and trigger the link defined in the payload.
+
+      The call to action type for the main button (default: none -> exit).
+
+      Example: -main_button_cta_type link
+
+</details>
+
+<details>
+  <summary> -main_button_cta_payload </summary>
+
+      Value: "text"
+
+      An URL if [ link ] cta type defined.
+
+      Example: -main_button_cta_payload "URL"
+
+</details>
+
+<details>
+  <summary> -secondary_button_label </summary>
+
+      Value: "text"
+
+      The label of the secondary button.
+
+      Example: -secondary_button_label "Secondary button title"
+
+</details>
+
+<details>
+  <summary> -secondary_button_cta_type </summary>
+
+      Values:
+         - none: exit with the related return value;
+         - link: exit with the related return value and trigger the link defined in the payload.
+
+      The call to action type for the secondary button (default: none -> exit).
+
+      Example: -secondary_button_cta_type link
+
+</details>
+
+<details>
+  <summary> -secondary_button_cta_payload </summary>
+
+      Value: "text"
+
+      An URL if [ link ] cta type defined.
+
+      Example: -secondary_button_cta_payload "URL"
+
+</details>
+
+<details>
+  <summary> -tertiary_button_label </summary>
+
+      Value: "text"
+
+      The label of the tertiary button.
+
+      Example: -tertiary_button_label "Tertiary button title"
+
+</details>
+
+<details>
+  <summary> -tertiary_button_cta_type </summary>
+
+      Values:
+         - link: trigger the link defined in the payload;
+         - exitlink: exit with the related return value and trigger the link defined in the payload.
+
+      The call to action type for the tertiary button.
+
+      Example: -tertiary_button_cta_type link
+
+</details>
+
+<details>
+  <summary> -tertiary_button_cta_payload </summary>
+
+      Value: "text"
+
+      A mandatory URL if [ link ] cta type defined, optional if [ exitlink ] cta defined.
+
+      Example: -tertiary_button_cta_payload "URL"
+
+</details>
+
+## Pop-up UI additional arguments
+
+<details>
+  <summary> -bar_title </summary>
+
+      Value: "text"
+
+      The bar title for the "popup" UI type. Not used for "banner" UI type.
+
+      Example: -bar_title "Bar Title"
+
+</details>
+
+<details>
+  <summary> -icon_path </summary>
+
+      Value: "text"
+
+      The custom icon path defined for this notification (Available only for "popup" UI type)
+
       Example: -icon_path "~/Icon/Path.png"
-### -accessory_view_type: [ text | whitebox | timer | image | video | progressbar | input | securedInput ]
+
+</details>
+
+<details>
+  <summary> -accessory_view_type </summary>
+
+      Value:
+         - whitebox: white box with the text defined in the payload;
+         - timer: countdown with the value defined in the payload;
+         - image: image from the url/path defined in the payload;
+         - video: video from the url/path defined in the payload;
+         - progressbar: progress bar with the starting valued defined in the payload;
+         - input: input field;
+         - securedInput: secured input field;
+
       The UI type for the needed accessory view.
+
       Example: -accessory_view_type text
-### -accessory_view_payload: 
+
+</details>
+
+<details>
+  <summary> -accessory_view_payload </summary>
+
+      Value: "text"
+
       The payload for the accessory view:
-      - Text for [ text | whitebox ] view type;
-      - Seconds for [ timer ] view type;
+      - Text for [ whitebox ] view type;
+      - (up to v2.0.0) Seconds for [ timer ] view type;
+      - (from v2.1.0) Text for [ timer ] view type. This will be timer's label. Use "%@" to define timer's position inside the label. Use [ -timeout ] argument to define timer's duration;
       - File path/link for [ image | video ] view type;
       - Text with the format "/percent DOUBLE /top_message TEXT /bottom_message TEXT /user_interaction_enabled BOOL /user_interruption_allowed BOOL" for [ progressbar ] view type;
       - Text as placeholder for the [ input | securedInput ] view type.
-      Example: -accessory_view_payload "Something"
-### -main_button_label: 
-      The label of the main button
-      Example: -main_button_label "Main button title"
-### -main_button_cta_type: [ none | link ]
-      The call to action type for the main button (default: none -> exit).
-      Example: -main_button_cta_type link
-### -main_button_cta_payload: 
-      An URL if [ link ] cta type defined.
-      Example: -main_button_cta_payload "URL"
-### -secondary_button_label: 
-      The label of the secondary button.
-      Example: -secondary_button_label "Secondary button title"
-### -secondary_button_cta_type: [ none | link ]
-      The call to action type for the secondary button (default: none -> exit).
-      Example: -secondary_button_cta_type link
-### -secondary_button_cta_payload: 
-      An URL if [ link ] cta type defined.
-      Example: -secondary_button_cta_payload "URL"
-### -tertiary_button_label: 
-      The label of the tertiary button.
-      Example: -tertiary_button_label "Tertiary button title"
-### -tertiary_button_cta_type: [ link | exitlink ]
-      The call to action type for the tertiary button.
-      Example: -tertiary_button_cta_type link
-### -tertiary_button_cta_payload: 
-      A mandatory URL if [ link ] cta type defined, optional if [ exitlink ] cta defined.
-      Example: -tertiary_button_cta_payload "URL"
-### -help_button_cta_type: [ link | infopopup ]
+
+      Example 1: -accessory_view_payload "This is the time left: %@" (from v2.1.0)
+      Example 2: -accessory_view_payload ""/percent 0 /top_message This is the top message /bottom_message This is the bottom message
+
+</details>
+
+For more details about the available Accessory Views for the Pop-up UI please see [here](https://github.ibm.com/Mac-At-IBM/notification-agent/wiki/Popup-UI-Accessory-Views).
+<details>
+  <summary> -help_button_cta_type </summary>
+
+      Value:
+         - link: trigger the url defined in the payload;
+         - infopopup: shows an info pop-up with the text defined in the payload;
+
       The call to action type for the help button.
+
       Example: -help_button_cta_type link
-### -help_button_cta_payload: 
+
+</details>
+
+<details>
+  <summary> -help_button_cta_payload </summary>
+
+      Value: "text"
+
       An URL for [ link ] cta type or text for [ infopopup ] cta type.
+
       Example: -help_button_cta_payload "URL"
-### -timeout: 
-      The timeout for the notification. After this amount of seconds the main action is triggered if no [ timer ] accessory view was defined. Available only for [ popup ] UI type.
-      Example: -timeout 300
-### -always_on_top: 
-      Flag that tells the UI to keep the popup always on top of the window hierarchy.
+
+</details>
+
+<details>
+  <summary> -always_on_top </summary>
+
+      Value: nil
+
+      Flag that tells the UI to keep the pop-up always on top of the window hierarchy.
+
       Example: -always_on_top
 
-## Special arguments:
-### --help 
-      Show help's page
-### --version
-      Show app's version
-### --v
-      Verbose mode
+</details>
 
-## Configuration arguments:
-### -default_popup_bar_title:
-      Default popups bar title.
-      Example: -default_popup_bar_title "Title"
-### -default_popup_icon_path:
-      Path for the default popups icon.
-      Example: -default_popup_icon_path "~/Icon/Path.png"
-### -default_popup_timeout:
-      Default popups background timeout.
-      Example: -default_popup_timeout 300
-### -default_banner_timeout:
-      Default banners backgound timeout.
-      Example: -default_banner_timeout 300
-### -default_main_button_label:
-      Default main button label.
-      Example: -default_main_button_label "Label"
-### -reset
-      Reset all the values defined by the arguments that follow this.
-### Example 
-      Set
-      ~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications --config -default_popup_bar_title "Test title" -default_popup_icon_path "~/Desktop/Icon.png" -default_popup_timeout 300 -default_banner_timeout 300 -default_main_button_label "Ok" 
+<details>
+  <summary> -silent (available from v2.0.1)</summary>
 
-      Reset
-      ~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications --config -reset -default_popup_bar_title -default_popup_icon_path -default_popup_timeout -default_banner_timeout -default_main_button_label 
+      Value: nil
 
-## Return values:
+      Flag that tells the UI to not produce any sound when appear.
+
+      Example: -silent
+
+</details>
+
+<details>
+  <summary> -timeout </summary>
+
+      Value: integer
+
+      The timeout for the notification. After this amount of seconds the app exit with the related exit code (4) if no [ timer ] accessory view was defined.
+
+      Example: -timeout 300
+
+</details>
+
+## Return values
 * 0 - Main button clicked.
 * 1 - Internal error.
 * 2 - Secondary button clicked.
 * 3 - Tertiary button clicked.
+* 4 - Timeout. (Available from version **2.0.0**)
 * 200 - Untracked success.
 * 201 - User dimissed the notification banner
 * 239 - Received SigInt.
@@ -115,16 +293,14 @@
 * 255 - Invalid arguments syntax.
 * 260 - Unable to load resources
 
-## Syntactic rules:
-* At least one argument between [ -title | -subtitle | -accessory_view_type + -accessory_view_payload ] must be defined to present a popup/banner.
-* By default tertiary button on [ popup ] UI type is not destructive. Use [ exitlink ] cta type to trigger a link (optional) and make it destructive for the popup.
+## Syntactic rules
+* At least one argument between [ -title | -subtitle | -accessory_view_type + -accessory_view_payload ] must be defined to present a [ popup ] UI.
+* [ -payload ] must be defined and is the only argument needed to present an onboarding UI.
+* At least one argument between [ -title | -subtitle ] must be defined to present a banner UI.
+* By default tertiary button on [ popup ] UI type is not destructive. Use [ exitlink ] cta type to trigger a link (optional) and make it destructive for the pop-up.
 * In general if a call to action type is defined for a button, must be defined also the related payload. Except for the cta types [ none | exitlink ].
-
-## Be aware of:
 * If no call to action type defined for a button the default one is [ none ], that simply return the exit code related to the clicked button.
-* Help button will not be showed on [ banner ] UI type.
-* Accessory views will not be showed on [ banner ] UI type.
 
-## Usage examples:
-* **Popup UI:** `~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "Test accessory view" -main_button_label "Main button" -secondary_button_label "Secondary button" -tertiary_button_label "Tertiary button" -tertiary_button_cta_type link -tertiary_button_cta_payload "https://www.ibm.com" -help_button_cta_type infopopup -help_button_cta_payload "Test help text"`
-* **Banner UI:** `~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications -type banner -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "Test accessory view" -main_button_label "Main button" -secondary_button_label "Secondary button" -tertiary_button_label "Tertiary button" -tertiary_button_cta_type link -tertiary_button_cta_payload "https://www.ibm.com"`
+## Notes
+* Mac@IBM Notifications provides also a configuration mode that let's the admin define some useful default values, please read more about [here](https://github.com/IBM/mac-ibm-notifications/wiki/Configuration-mode).
+* You can find some useful special arguments [here](https://github.com/IBM/mac-ibm-notifications/wiki/Special-arguments).
