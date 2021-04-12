@@ -81,12 +81,12 @@ Example command:
  <summary>Secured input</summary>
  <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_secured_input.png" alt="Secured input example" width="600" height="290">
 
-To display a secured input style pop-up pass `-accessory_view_type securedInput` parameter.
+To display a secured input style pop-up pass `-accessory_view_type securedinput` parameter.
 
 Secured input has a mandatory `-accessory_view_payload` parameter as quoted text, which will show as a placeholder for secured input field.
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type securedInput -accessory_view_payload "Enter password" -main_button_label "OK"`
+`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type securedinput -accessory_view_payload "Enter password" -main_button_label "OK"`
 </details>
 
 <details>
