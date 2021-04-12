@@ -196,7 +196,7 @@ The available arguments list varies based on the type of UI you're trying to sho
          - video: video from the url/path defined in the payload;
          - progressbar: progress bar with the starting valued defined in the payload;
          - input: input field;
-         - securedInput: secured input field;
+         - securedinput: secured input field;
 
       The UI type for the needed accessory view.
 
