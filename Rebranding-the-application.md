@@ -15,3 +15,10 @@ To change them, in Project Navigator select and right click folder `Resources ->
 
 
 ![open_assets_in_finder](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/rebranding/open_assets_in_finder.png)
+
+Inside Finder you will see all the icons used by the app.
+
+![icons_in_finder](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/rebranding/upload_icons.png)
+
+1. To change app icon, replace all `PNG` files inside `AppIcon.appiconset` folder, with your custom icon files. The file names and resolution **must be exactly same** as the original files. For example file `16x16@2x.png` must be named `16x16@2x.png` and must have resolution 32x32 pixels.
+2. To change a pop up icon, replace file `512x512@2x.pdf` inside `Common -> default_icon.imageset` folder with your custom icon file. The file name **must be the same** as the original file, and for best result we recommend keeping the resolution at 1024x1024 pixels 
