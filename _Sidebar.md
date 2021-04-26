@@ -7,3 +7,4 @@
   * [Deep link usage](https://github.com/IBM/mac-ibm-notifications/wiki/Deep-link-usage)
   * [Script Examples](https://github.com/IBM/mac-ibm-notifications/wiki/Script-Examples)
   * [Archive, sign and notarize the App](https://github.com/IBM/mac-ibm-notifications/wiki/Archive,-sign-and-notarize-the-app)
+  * [Rebranding the application](https://github.com/IBM/mac-ibm-notifications/wiki/Rebranding-the-application)
