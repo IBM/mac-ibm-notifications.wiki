@@ -8,3 +8,10 @@
 1. To change a default pop up title open file `Localizable.strings` located in `Notification Agent -> Resources`
 2. Change the value on line 11 to anything suitable to your needs (marked with red arrow on the screenshot above)
 3. Press `CMD+s` to save the changes
+
+### Changing application icons
+There are two kinds of icons in this application. App icons - used as an application icons by macOS and icon on a banner notification, and `default_icon` used as an icon on a pop ups.  
+To change them, in Project Navigator select and right click folder `Resources -> Assets.xcassets`. Choose option `Show in Finder` as per screenshot below  
+
+
+![open_assets_in_finder](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/rebranding/open_assets_in_finder.png)
