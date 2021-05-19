@@ -287,8 +287,8 @@ For more details about the available Accessory Views for the Pop-up UI please se
 * 3 - Tertiary button clicked.
 * 4 - Timeout. (Available from version **2.0.0**)
 * 200 - Untracked success.
-* 201 - User dimissed the notification banner
-* 239 - Received SigInt.
+* 201 - Received SigInt.
+* 239 - User dismissed the notification banner/onboarding window.
 * 250 - Invalid number of arguments.
 * 255 - Invalid arguments syntax.
 * 260 - Unable to load resources
