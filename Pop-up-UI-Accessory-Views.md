@@ -59,7 +59,7 @@ To display a video style pop-up pass `-accessory_view_type video` parameter.
 Video has a mandatory `-accessory_view_payload` parameter as direct URL of the video or absolute path to the video file as quoted text. If video path or URL does not exist or is incorrect, error message is printed.
 
 Error message when video is incorrect:    
-`Unable to load video from https://www.youtube.com/watch\?v\=r7E1TJ1HtM0`  
+`Unable to load video from /Users/johny/Documents/video.mov`  
 
 Example command:  
 `./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type video -accessory_view_payload "/Users/johny/Documents/video.mov" -main_button_label "OK"`
