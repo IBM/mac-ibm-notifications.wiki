@@ -228,3 +228,76 @@ else
     echo "Progress bar completed successfully"
 fi
 ```
+
+### Onboarding
+
+**Shell**
+```
+#!/bin/bash
+
+# Required for executing a popup to the user space via an MDM depoloyment
+CURRENTUSER=$(ls -l /dev/console | awk '{print $3}')
+
+# Mac@IBM Notifications binary paths
+NA_PATH="/Applications/Mac@IBM Notifications.app/Contents/MacOS/Mac@IBM Notifications"
+
+# Variables for the popup notification for ease of customization
+WINDOWTYPE="onboarding"
+PAYLOAD=$(cat <<-END
+{
+   "pages":[
+      {
+         "title":"First page's title",
+         "subtitle":"First page's subtitle",
+         "body":"First page's body",
+         "mediaType":"image",
+         "mediaPayload":"http://image.address"
+      },
+      {
+         "title":"Second page's title",
+         "subtitle":"Second page's subtitle",
+         "body":"Second page's body",
+         "mediaType":"video",
+         "mediaPayload":"http://video.address"
+      },
+      {
+         "title":"Third page's title",
+         "subtitle":"Third page's subtitle",
+         "body":"Third page's body",
+         "mediaType":"image",
+         "mediaPayload":"base64encodedimage",
+         "infoSection":{
+            "fields":[
+               {
+                  "label":"First label only"
+               },
+               {
+                  "label":"Second label only"
+               },
+               {
+                  "label":"Third label only"
+               }
+            ]
+         }
+      }
+   ]
+}
+END
+)
+
+### FUNCTIONS ###
+
+prompt_user() {
+    button=$(sudo -u "${CURRENTUSER}" \
+        "${NA_PATH}" \
+        -type "${WINDOWTYPE}" \
+        -payload "${PAYLOAD}")
+
+    echo "$?"
+}
+
+### END FUNCTIONS ###
+
+RESPONSE=$(prompt_user)
+echo "$RESPONSE"
+```
