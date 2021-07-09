@@ -1,6 +1,6 @@
 ### Changing the application name and bundle identifier
 ![change_app_name](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/rebranding/change_app_name_and_budle_id.png)
-1. To change application name open the project in Xcode, in Project Navigator select "Notification Agent" and double click on target "Mac@IBM Notifications" (nr. 1 on picture above).  
+1. To change application name open the project in Xcode, in Project Navigator select "Notification Agent" and double click on target "IBM Notifier" (nr. 1 on picture above).  
 2. Then change bundle identifier (nr. 2 on picture above) - see detailed description [here](https://github.com/IBM/mac-ibm-notifications/wiki/Archive,-sign-and-notarize-the-app#the-steps)
 
 ### Changing pop up bar title
