@@ -19,7 +19,7 @@ This profile will target the agent bundle identifier (`com.ibm.cio.notifier` in 
 
 The resultant config profile should look like this:
 
-<img src="https://github.com/IBM/mac-ibm-notifications/raw/main/Images/DeepLinkConfig.png" alt="White box example" width="441" height="389">
+<img src="https://github.com/IBM/mac-ibm-notifications/raw/main/Images/deeplink_config.png" alt="White box example" width="441" height="389">
 
 ## How to generate a JWT Token?
 To simplify generating JWTs [here](https://github.com/IBM/mac-ibm-notifications/blob/main/jwt-generator) we provide a small helper tool in Python which you can use to generate fully compliant, production ready JSON Web Tokens. The [README file](https://github.com/IBM/mac-ibm-notifications/blob/main/jwt-generator/README.md) contains detailed description about using it. If you want to just quickly start using secured deep links in Mac@IBM Notifications, first make sure you have Python 3 installed on your device and then enter following commands to your terminal once inside of `jwt-generator` folder in the project:    
