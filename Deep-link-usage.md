@@ -1,4 +1,4 @@
-Mac@IBM Notifications provide also a light and state less method to trigger Banner, Pop-up and Onboarding UIs: Deep links.
+**IBM Notifier** (Mac@IBM Notifications) provide also a light and state less method to trigger Banner, Pop-up and Onboarding UIs: Deep links.
 
 The default url schema associated with the app is `macatibm` and the path to trigger UIs is `shownotification`.
 
@@ -40,4 +40,4 @@ Each token will be valid for 10 minutes after generation (see [README file](http
 
 ## Example
 This is an example on how to trigger a simple Pop-up with a deep link:   
-`open "macatibm:shownotification?token=THISISATOKEN&type=popup&title=This%20is%20a%20title&subtitle=This%20is%20a%20subtitle"`
+`open "ibmnotifier:shownotification?token=THISISATOKEN&type=popup&title=This%20is%20a%20title&subtitle=This%20is%20a%20subtitle"`
