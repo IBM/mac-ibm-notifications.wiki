@@ -15,7 +15,7 @@ Let's see in detail how it looks like.
 * Your team **Developer ID Application** certificate installed in you Keychain.  
 
 ## The steps
-1. The first mandatory task is to change the bundle app bundle Identifier. A bundle ID or bundle identifier uniquely identifies an application in Apple's ecosystem. This means that no two applications can have the same bundle identifier. This also means that your custom version of the Mac@IBM Notifications app needs a new bundle ID. The bundle ID format that we suggest is: com.<your-comany-name>.<optional-business-unit>.mac-notification-agent  
+1. The first mandatory task is to change the bundle app bundle Identifier. A bundle ID or bundle identifier uniquely identifies an application in Apple's ecosystem. This means that no two applications can have the same bundle identifier. This also means that your custom version of the **IBM Notifier** (Mac@IBM Notifications) app needs a new bundle ID. The bundle ID format that we suggest is: com.<your-comany-name>.<optional-business-unit>.mac-notification-agent  
 [Read more](https://developer.apple.com/documentation/bundleresources/information_property_list/cfbundleidentifier) about bundle identifiers.  
 ![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Sign%26Notarize/0.png)
 1. Once you're ready to distribute the app the first thing to do is to Archive it: go on "**Product**" -> "**Archive**"
