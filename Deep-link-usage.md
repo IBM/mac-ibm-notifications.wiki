@@ -13,7 +13,7 @@ Every token can specify a different expiration date and set different other clai
 
 ## How to enable deep link security and share the public key with the agent?
 To enable deep link security the admin should deploy and ad-hoc configuration profile on the user device.
-This profile will target the agent bundle identifier (`com.ibm.cio.be.mac-notification-agent` in this case) with two custom settings:
+This profile will target the agent bundle identifier (`com.ibm.cio.notifier` in this case) with two custom settings:
 * deeplinkSecurity = YES
 * deeplinkSecurityKey = YOUR_JWT_PUBLIC_KEY
 
