@@ -1,7 +1,7 @@
-Mac@IBM Notifications provide also a "configuration mode" that lets you define some default values.
+**IBM Notifier** (Mac@IBM Notifications) provide also a "configuration mode" that lets you define some default values.
 
 ## Syntax
-`~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications [--config] [-reset] [-default_popup_bar_title] [-default_popup_icon_path] [-default_popup_timeout] [-default_banner_timeout] [-default_main_button_label]`
+`~/IBM\ Notifier.app/Contents/MacOS/IBM\ Notifier [--config] [-reset] [-default_popup_bar_title] [-default_popup_icon_path] [-default_popup_timeout] [-default_banner_timeout] [-default_main_button_label]`
 
 ## Available configuration arguments
 <details>
@@ -9,7 +9,7 @@ Mac@IBM Notifications provide also a "configuration mode" that lets you define s
 
       Value: "text"
 
-      Default pop-up's bar title. By default is set to "Mac@IBM Notifications".
+      Default pop-up's bar title. By default is set to "IBM Notifier".
 
       Example: -default_popup_bar_title "Title"
 
@@ -52,10 +52,10 @@ Mac@IBM Notifications provide also a "configuration mode" that lets you define s
 To set new values for these parameters you must use the special argument `--config` followed by the [ argument value ] pairs.
 
 **Usage:**
-`~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications --config -default_popup_bar_title "Test title" -default_popup_icon_path "~/Desktop/Icon.png" -default_popup_timeout 300 -default_main_button_label "Ok"`
+`~/IBM\ Notifier.app/Contents/MacOS/IBM\ Notifier --config -default_popup_bar_title "Test title" -default_popup_icon_path "~/Desktop/Icon.png" -default_popup_timeout 300 -default_main_button_label "Ok"`
 
 ## Reset original values
 To reset one or more of these parameters to their original value you must use the argument `-reset` (in addition to `--config`) followed by the [ argument ] related to the parameters you desire to reset.
 
 **Usage:**
-`~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications --config -reset -default_popup_bar_title -default_popup_icon_path -default_popup_timeout -default_main_button_label`
+`~/IBM\ Notifier.app/Contents/MacOS/IBM\ Notifier --config -reset -default_popup_bar_title -default_popup_icon_path -default_popup_timeout -default_main_button_label`
