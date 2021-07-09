@@ -1,4 +1,4 @@
-While the Mac@IBM Notifications app can be run without administrative permissions, any framework that executes scripts outside of the user context will require that you capture and impersonate that user to display the popup.
+While the **IBM Notifier** (Mac@IBM Notifications) app can be run without administrative permissions, any framework that executes scripts outside of the user context will require that you capture and impersonate that user to display the popup.
 
 Below are two script examples of a Pop-up Dialog box that can be run either locally or through an MDM script delivery framework like Jamf. The additional examples that follow are intended to be executed locally for testing purposes.
 
@@ -11,8 +11,8 @@ Below are two script examples of a Pop-up Dialog box that can be run either loca
 # Required for executing a popup to the user space via an MDM depoloyment
 CURRENTUSER=$(ls -l /dev/console | awk '{print $3}')
 
-# Mac@IBM Notifications binary paths
-NA_PATH="/Applications/Mac@IBM Notifications.app/Contents/MacOS/Mac@IBM Notifications"
+# IBM Notifier binary paths
+NA_PATH="/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier"
 
 # Variables for the popup notification for ease of customization
 WINDOWTYPE="popup"
@@ -26,7 +26,7 @@ SUBTITLE="Enter popup information here. \n\nThis can be whatever you want."
 ### FUNCTIONS ###
 
 prompt_user() {
-    # This will call the Mac@IBM Notification Agent
+    # This will call the IBM Notifier Agent
     # USAGE: prompt_user "1" for two buttons, otherwise just the function for one
     if [[ "${#1}" -ge 1 ]]; then
         sec_button=("-secondary_button_label" "${BUTTON_2}")
@@ -65,8 +65,8 @@ echo "$RESPONSE"
 import subprocess
 from SystemConfiguration import SCDynamicStoreCopyConsoleUser
 
-# Mac@IBM Notifications binary paths
-NA_PATH = '/Applications/Mac@IBM Notifications.app/Contents/MacOS/Mac@IBM Notifications'
+# IBM Notifier binary paths
+NA_PATH = '/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier'
 
 # Variables for the popup notification for ease of customization
 WINDOWTYPE = 'popup'
@@ -88,7 +88,7 @@ def get_user():
     return username
 
 def prompt_user(two_button):
-    '''This will call the Mac@IBM Notification Agent
+    '''This will call the IBM Notifier Agent
        USAGE: prompt_user('1') for two buttons, otherwise just prompt_user('') for one'''
     nota = ['sudo', '-u', CURRENTUSER, NA_PATH,
                 '-type', WINDOWTYPE,
@@ -135,8 +135,8 @@ if __name__ == "__main__":
 #!/bin/bash
 # Deploy an encoded jpg within the script to be used within a dialog popup
 
-# Mac@IBM Notifications binary paths
-NA_PATH="/Applications/Mac@IBM Notifications.app/Contents/MacOS/Mac@IBM Notifications"
+# IBM Notifier binary paths
+NA_PATH="/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier"
 
 # Variables for the popup notification for ease of customization
 WINDOWTYPE="popup"
@@ -188,8 +188,8 @@ find /private/tmp -name "$PIPE_NAME" -delete
 mkfifo /private/tmp/${PIPE_NAME}
 exec 3<> /private/tmp/${PIPE_NAME}
 
-# Mac@IBM Notifications Progress Bar configuration
-"/Applications/Mac@IBM Notifications.app/Contents/MacOS/Mac@IBM Notifications" \
+# IBM Notifier Progress Bar configuration
+"/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier" \
 -type "popup" \
 -title "Test Progress Bar" \
 -subtitle "You should see some progress here" \
@@ -197,14 +197,14 @@ exec 3<> /private/tmp/${PIPE_NAME}
 -accessory_view_payload "/percent 0 /user_interruption_allowed True" \
 -main_button_label "OK" < /private/tmp/${PIPE_NAME} &
 
-PB_PS=$(pgrep "Mac@IBM Notifications")
+PB_PS=$(pgrep "IBM Notifier")
 echo "$PB_PS"
 
 # In this example we are doing a 5 digit increment up to 100 and updating the progress bar messages with a
 # random selection from our quote array defined above. In real world usage your update commands would run
 # in the until block and update your progress percentage and description accordingly.
 until [[ "$COUNTER" -ge 100 ]]; do
-    if [[ $(pgrep -q "Mac@IBM Notifications"; echo $?) -ne 0 ]]; then
+    if [[ $(pgrep -q "IBM Notifier"; echo $?) -ne 0 ]]; then
         # Cancel initiated, roll back changes and break the until loop here
         CANCEL=1
         echo "Rolling back"
@@ -238,8 +238,8 @@ fi
 # Required for executing a popup to the user space via an MDM depoloyment
 CURRENTUSER=$(ls -l /dev/console | awk '{print $3}')
 
-# Mac@IBM Notifications binary paths
-NA_PATH="/Applications/Mac@IBM Notifications.app/Contents/MacOS/Mac@IBM Notifications"
+# IBM Notifier binary paths
+NA_PATH="/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier"
 
 # Variables for the popup notification for ease of customization
 WINDOWTYPE="onboarding"
