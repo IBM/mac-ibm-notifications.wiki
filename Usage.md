@@ -1,9 +1,9 @@
 In the follow images you can see all the customizable elements for each **UI**.
 
 ### Pop-up
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup.png)
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup.png)
 ### Notification banner
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/banner.png)
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banner.png)
 ### Onboarding
 ![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/onboarding_1.png)
 Please see more [HERE](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow) about the Onboarding UI.
