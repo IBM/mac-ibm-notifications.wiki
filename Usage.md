@@ -1,14 +1,14 @@
 In the follow images you can see all the customizable elements for each **UI**.
 
 ### Pop-up
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup.png)
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup.png)
 ### Notification banner
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banner.png)
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/banner.png)
 ### Onboarding
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Onboarding%20-%20Dark%20-%201.png)
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/onboarding_1.png)
 Please see more [HERE](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow) about the Onboarding UI.
 ## Syntax
-`~/Mac@IBM\ Notifications.app/Contents/MacOS/Mac@IBM\ Notifications [-type] [-payload] [-bar_title] [-title] [-subtitle] [-icon_path] [-accessory_view_type] [-accessory_view_payload] [-main_button_label] [-main_button_cta_type] [-main_button_cta_payload] [-secondary_button_label] [-secondary_button_cta_type] [-secondary_button_cta_payload] [-tertiary_button_label] [-tertiary_button_cta_type] [-tertiary_button_cta_payload] [-help_button_cta_type] [-help_button_cta_payload] [-timeout] [-always_on_top]`
+`~/IBM\ Notifier.app/Contents/MacOS/IBM\ Notifier [-type] [-payload] [-bar_title] [-title] [-subtitle] [-icon_path] [-accessory_view_type] [-accessory_view_payload] [-main_button_label] [-main_button_cta_type] [-main_button_cta_payload] [-secondary_button_label] [-secondary_button_cta_type] [-secondary_button_cta_payload] [-tertiary_button_label] [-tertiary_button_cta_type] [-tertiary_button_cta_payload] [-help_button_cta_type] [-help_button_cta_payload] [-timeout] [-always_on_top]`
 
 The available arguments list varies based on the type of UI you're trying to show to the end user, except for the `-type` argument of course, in fact some of these are specific for the **Pop-up UI**.
 
@@ -302,5 +302,5 @@ For more details about the available Accessory Views for the Pop-up UI please se
 * If no call to action type defined for a button the default one is [ none ], that simply return the exit code related to the clicked button.
 
 ## Notes
-* Mac@IBM Notifications provides also a configuration mode that let's the admin define some useful default values, please read more about [here](https://github.com/IBM/mac-ibm-notifications/wiki/Configuration-mode).
+* **IBM Notifier** (Mac@IBM Notifications) provides also a configuration mode that let's the admin define some useful default values, please read more about [here](https://github.com/IBM/mac-ibm-notifications/wiki/Configuration-mode).
 * You can find some useful special arguments [here](https://github.com/IBM/mac-ibm-notifications/wiki/Special-arguments).
