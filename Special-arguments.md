@@ -1,4 +1,4 @@
-The following is a list of special arguments that could help you debug problems and find informations about Mac@IBM Notifications.
+The following is a list of special arguments that could help you debug problems and find informations about **IBM Notifier** (Mac@IBM Notifications).
 <details>
   <summary> --help </summary>
 
@@ -17,5 +17,19 @@ The following is a list of special arguments that could help you debug problems 
   <summary> --v </summary>
 
       Verbose execution mode.
+
+</details>
+
+<details>
+  <summary> --terms </summary>
+
+      Shows the Terms & Conditions.
+
+</details>
+
+<details>
+  <summary> --privacy </summary>
+
+      Shows the Privacy Policy.
 
 </details>
