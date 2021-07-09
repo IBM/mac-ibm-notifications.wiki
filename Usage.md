@@ -1,11 +1,14 @@
 In the follow images you can see all the customizable elements for each **UI**.
 
 ### Pop-up
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup.png)
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup.png" alt="White box example" width="641" height="598">
+
 ### Notification banner
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banner.png)
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banner.png" alt="White box example" width="595" height="330">
+
 ### Onboarding
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/onboarding_1.png)
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/onboarding_1.png" alt="White box example" width="678" height="555">
+
 Please see more [HERE](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow) about the Onboarding UI.
 ## Syntax
 `~/IBM\ Notifier.app/Contents/MacOS/IBM\ Notifier [-type] [-payload] [-bar_title] [-title] [-subtitle] [-icon_path] [-accessory_view_type] [-accessory_view_payload] [-main_button_label] [-main_button_cta_type] [-main_button_cta_payload] [-secondary_button_label] [-secondary_button_cta_type] [-secondary_button_cta_payload] [-tertiary_button_label] [-tertiary_button_cta_type] [-tertiary_button_cta_payload] [-help_button_cta_type] [-help_button_cta_payload] [-timeout] [-always_on_top]`
