@@ -3,7 +3,7 @@
 <details>
  <summary>Whitebox</summary>
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_whitebox.png" alt="White box example" width="600" height="290">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_whitebox.png" alt="White box example" width="641" height="275">
 
 To display a whitebox style pop-up pass `-accessory_view_type whitebox` parameter.
 
@@ -14,7 +14,7 @@ Example command:
 
 Whitebox also supports a Markdown styled text as a payload, it will render all supported Markdown flavors.
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_whitebox_markdown.png" alt="White box markdown example" width="600" height="290">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_whitebox_markdown.png" alt="White box markdown example" width="641" height="311">
 
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "## This is markdown\n  **It's cool**\n _It supports all major flavors_" -main_button_label "OK"`
@@ -23,7 +23,7 @@ Example command:
 
 <details>
  <summary>Timer</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_timer.png" alt="Timer example" width="600" height="290">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_timer.png" alt="Timer example" width="641" height="275">
 
 To display a timer style pop-up pass `-accessory_view_type timer` parameter.
 
@@ -36,7 +36,7 @@ Example command:
 
 <details>
  <summary>Image</summary>
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_image.png" alt="Image example" width="600" height="400">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_image.png" alt="Image example" width="641" height="534">
 
 To display an image style pop-up pass `-accessory_view_type image` parameter.
 
@@ -52,7 +52,7 @@ Example command:
 
 <details>
  <summary>Video</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_video.png" alt="Video example" width="800" height="550">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_video.png" alt="Video example" width="641" height="507">
 
 To display a video style pop-up pass `-accessory_view_type video` parameter.
 
@@ -67,7 +67,7 @@ Example command:
 
 <details>
  <summary>Input</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_input.png" alt="Input example" width="600" height="290">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_input.png" alt="Input example" width="641" height="278">
 
 To display an input style pop-up pass `-accessory_view_type input` parameter.
 
@@ -79,7 +79,7 @@ Example command:
 
 <details>
  <summary>Secured input</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_secured_input.png" alt="Secured input example" width="600" height="290">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_secured_input.png" alt="Secured input example" width="641" height="278">
 
 To display a secured input style pop-up pass `-accessory_view_type securedinput` parameter.
 
@@ -91,7 +91,7 @@ Example command:
 
 <details>
  <summary>Progress bar</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_progressbar.png" alt="Progress bar example" width="600" height="290">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_progressbar.png" alt="Progress bar example" width="641" height="299">
 
 To display a progress bar style pop-up pass `-accessory_view_type progressbar` parameter.
 
@@ -110,7 +110,7 @@ The progress bar could also show an indeterminate behaviour, to do so use `/perc
 
 PN: you can pass from an indeterminate behaviour to a determinate one defining a different `/percent` but not the other way around.  
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_progressbar_done.png" alt="Progress bar example" width="600" height="290">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_progressbar_done.png" alt="Progress bar example" width="641" height="299">
 
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type progressbar -accessory_view_payload "/percent 25 /top_message ProgressBar top message /bottom_message Progress" -main_button_label "OK"`
