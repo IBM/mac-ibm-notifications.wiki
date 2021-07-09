@@ -10,14 +10,14 @@ To display a whitebox style pop-up pass `-accessory_view_type whitebox` paramete
 Whitebox has a mandatory `-accessory_view_payload` parameter as quoted text which will be displayed inside the whitebox.  
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "Test accessory view" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "Test accessory view" -main_button_label "OK"`
 
 Whitebox also supports a Markdown styled text as a payload, it will render all supported Markdown flavors.
 
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_whitebox_markdown.png" alt="White box markdown example" width="600" height="290">
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "## This is markdown\n  **It's cool**\n _It supports all major flavors_" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "## This is markdown\n  **It's cool**\n _It supports all major flavors_" -main_button_label "OK"`
 
 </details>
 
@@ -31,7 +31,7 @@ Timer has a mandatory `-accessory_view_payload` parameter as quoted text which d
 To define the timer position inside the label use `%@`.
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type timer -accessory_view_payload "Time left: %@" -timeout 300 -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type timer -accessory_view_payload "Time left: %@" -timeout 300 -main_button_label "OK"`
 </details>
 
 <details>
@@ -47,7 +47,7 @@ Error message when image does not exist:
 `Error while trying to load image at https://atlascorps.org/wp-content/2018/03/IBM-Logo.png, error: (null)`
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type image -accessory_view_payload "https://atlascorps.org/wp-content/uploads/2018/03/IBM-Logo.png" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type image -accessory_view_payload "https://atlascorps.org/wp-content/uploads/2018/03/IBM-Logo.png" -main_button_label "OK"`
 </details>
 
 <details>
@@ -62,7 +62,7 @@ Error message when video is incorrect:
 `Unable to load video from /Users/johny/Documents/video.mov`  
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type video -accessory_view_payload "/Users/johny/Documents/video.mov" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type video -accessory_view_payload "/Users/local/Documents/video.mov" -main_button_label "OK"`
 </details>
 
 <details>
@@ -74,7 +74,7 @@ To display an input style pop-up pass `-accessory_view_type input` parameter.
 Input has a mandatory `-accessory_view_payload` parameter as quoted text, which will show as a placeholder for input field.
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type input -accessory_view_payload "Enter your name" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type input -accessory_view_payload "Enter your name" -main_button_label "OK"`
 </details>
 
 <details>
@@ -86,7 +86,7 @@ To display a secured input style pop-up pass `-accessory_view_type securedinput`
 Secured input has a mandatory `-accessory_view_payload` parameter as quoted text, which will show as a placeholder for secured input field.
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type securedinput -accessory_view_payload "Enter password" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type securedinput -accessory_view_payload "Enter password" -main_button_label "OK"`
 </details>
 
 <details>
@@ -113,5 +113,5 @@ PN: you can pass from an indeterminate behaviour to a determinate one defining a
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_progressbar_done.png" alt="Progress bar example" width="600" height="290">
 
 Example command:  
-`./"Mac@IBM Notifications" -type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type progressbar -accessory_view_payload "/percent 25 /top_message ProgressBar top message /bottom_message Progress" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type progressbar -accessory_view_payload "/percent 25 /top_message ProgressBar top message /bottom_message Progress" -main_button_label "OK"`
 </details>
