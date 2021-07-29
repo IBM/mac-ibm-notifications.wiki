@@ -1,6 +1,6 @@
 **IBM Notifier** (Mac@IBM Notifications) provide also a light and state less method to trigger Banner, Pop-up and Onboarding UIs: Deep links.
 
-The default url schema associated with the app is `macatibm` and the path to trigger UIs is `shownotification`.
+The default url schema associated with the app is `ibmnotifier` and the path to trigger UIs is `shownotification`.
 
 This deep link accept all the available arguments used in the invocation through command line (except for the special arguments) but remember to remove the `-` from the front. (ex. `-title` -> `title`)
 
