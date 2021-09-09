@@ -9,3 +9,4 @@
   * [Script Examples](https://github.com/IBM/mac-ibm-notifications/wiki/Script-Examples)
   * [Archive, sign and notarize the App](https://github.com/IBM/mac-ibm-notifications/wiki/Archive,-sign-and-notarize-the-app)
   * [Rebranding the application](https://github.com/IBM/mac-ibm-notifications/wiki/Rebranding-the-application)
+  * [Privacy Policy - Terms & Conditions](https://github.com/IBM/mac-ibm-notifications/wiki/Terms-and-privacy)
