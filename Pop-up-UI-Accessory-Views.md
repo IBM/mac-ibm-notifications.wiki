@@ -188,7 +188,7 @@ Example command:
 
 <details>
  <summary>Checklist (available from v2.3.0)</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_1.png" alt="Checklist example" width="600" height="258"> 
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_1.png" alt="Checklist example" width="600" height="323"> 
 
 To display a list of elements with check boxes pass `-accessory_view_type checklist` parameter.
 
@@ -205,5 +205,5 @@ On the click of the main button the indexes of the selected items are printed be
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type checklist -accessory_view_payload "/list First\nSecond\nThird /required"`
 
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_2.png" alt="Checklist example" width="600" height="258"> 
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_2.png" alt="Checklist example" width="600" height="323"> 
 </details>
