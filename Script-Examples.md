@@ -8,9 +8,6 @@ Below are two script examples of a Pop-up Dialog box that can be run either loca
 ```
 #!/bin/bash
 
-# Required for executing a popup to the user space via an MDM depoloyment
-CURRENTUSER=$(ls -l /dev/console | awk '{print $3}')
-
 # IBM Notifier binary paths
 NA_PATH="/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier"
 
@@ -32,8 +29,7 @@ prompt_user() {
         sec_button=("-secondary_button_label" "${BUTTON_2}")
     fi
 
-    button=$(sudo -u "${CURRENTUSER}" \
-        "${NA_PATH}" \
+    button=$("${NA_PATH}" \
         -type "${WINDOWTYPE}" \
         -bar_title "${BAR_TITLE}" \
         -title "${TITLE}" \
@@ -79,18 +75,10 @@ SUBTITLE = 'Enter popup information here. \n\nThis can be whatever you want.'
 
 '''### FUNCTIONS ###'''
 
-def get_user():
-    '''Gets the logged in username'''
-    username = (SCDynamicStoreCopyConsoleUser(None, None, None) or [None])[0]
-    username = ('' if username in [u'loginwindow', None, u''] else username)
-    if not username:
-        username = 'Error: unable to get username'
-    return username
-
 def prompt_user(two_button):
     '''This will call the IBM Notifier Agent
        USAGE: prompt_user('1') for two buttons, otherwise just prompt_user('') for one'''
-    nota = ['sudo', '-u', CURRENTUSER, NA_PATH,
+    nota = [NA_PATH,
                 '-type', WINDOWTYPE,
                 '-bar_title', BAR_TITLE,
                 '-title', TITLE,
@@ -112,13 +100,6 @@ def prompt_user(two_button):
 
 
 if __name__ == "__main__":
-    # Needs to be executed prior to generating popups to gather local username
-    CURRENTUSER = get_user()
-
-    if CURRENTUSER == 'Error: unable to get username':
-        print CURRENTUSER
-        sys.exit(1)
-
     # Example 1 button prompt
     BUT_RESP = prompt_user('')
     print BUT_RESP
@@ -233,9 +214,6 @@ fi
 ```
 #!/bin/bash
 
-# Required for executing a popup to the user space via an MDM depoloyment
-CURRENTUSER=$(ls -l /dev/console | awk '{print $3}')
-
 # IBM Notifier binary paths
 NA_PATH="/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier"
 
@@ -286,8 +264,7 @@ END
 ### FUNCTIONS ###
 
 prompt_user() {
-    button=$(sudo -u "${CURRENTUSER}" \
-        "${NA_PATH}" \
+    button=$("${NA_PATH}" \
         -type "${WINDOWTYPE}" \
         -payload "${PAYLOAD}")
 

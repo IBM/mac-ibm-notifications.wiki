@@ -1,9 +1,9 @@
-### Pop-up UI can contain following accessory views
+### Pop-up UI can contain the following accessory views
 
 <details>
  <summary>Whitebox</summary>
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_whitebox.png" alt="White box example" width="641" height="275">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_whitebox.png" alt="White box example" width="641" height="275">
 
 To display a whitebox style pop-up pass `-accessory_view_type whitebox` parameter.
 
@@ -14,7 +14,7 @@ Example command:
 
 Whitebox also supports a Markdown styled text as a payload, it will render all supported Markdown flavors.
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_whitebox_markdown.png" alt="White box markdown example" width="641" height="311">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_whitebox_markdown.png" alt="White box markdown example" width="641" height="311">
 
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "## This is markdown\n  **It's cool**\n _It supports all major flavors_" -main_button_label "OK"`
@@ -23,7 +23,7 @@ Example command:
 
 <details>
  <summary>Timer</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_timer.png" alt="Timer example" width="641" height="275">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_timer.png" alt="Timer example" width="641" height="275">
 
 To display a timer style pop-up pass `-accessory_view_type timer` parameter.
 
@@ -36,7 +36,7 @@ Example command:
 
 <details>
  <summary>Image</summary>
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_image.png" alt="Image example" width="641" height="534">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_image.png" alt="Image example" width="641" height="534">
 
 To display an image style pop-up pass `-accessory_view_type image` parameter.
 
@@ -52,46 +52,68 @@ Example command:
 
 <details>
  <summary>Video</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_video.png" alt="Video example" width="641" height="507">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_video.png" alt="Video example" width="641" height="507">
 
 To display a video style pop-up pass `-accessory_view_type video` parameter.
 
-Video has a mandatory `-accessory_view_payload` parameter as direct URL of the video or absolute path to the video file as quoted text. If video path or URL does not exist or is incorrect, error message is printed.
+**Deprecated since 2.3.0**: 
+~~Video has a mandatory `-accessory_view_payload` parameter as direct URL of the video or absolute path to the video file as quoted text. If video path or URL does not exist or is incorrect, error message is printed.~~
+
+Video has a mandatory `-accessory_view_payload` parameter as quoted text, which can contain one or more of the following parameters:  
+`/url URL` tells the agent that the input field cannot be empty;  
+`/autoplay` optional boolean flag to set the video to autoplay or not;   
+`/delay INTEGER` optional delay in seconds for the autoplay of the video. By default it is set to 1 second. 
 
 Error message when video is incorrect:    
-`Unable to load video from /Users/johny/Documents/video.mov`  
+`Unable to load video from https://direct.link.to/video.mov`  
 
 Example command:  
-`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type video -accessory_view_payload "/Users/local/Documents/video.mov" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type video -accessory_view_payload "/url https://direct.link.to/video.mov /autoplay /delay 3" -main_button_label "OK"`
 </details>
 
 <details>
  <summary>Input</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_input.png" alt="Input example" width="641" height="278">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_input.png" alt="Input example" width="641" height="278">
 
 To display an input style pop-up pass `-accessory_view_type input` parameter.
 
-Input has a mandatory `-accessory_view_payload` parameter as quoted text, which will show as a placeholder for input field.
+**Deprecated since 2.3.0**: 
+~~Input has a mandatory `-accessory_view_payload` parameter as quoted text that represents the placeholder of the field.~~
+ 
+Input has a mandatory `-accessory_view_payload` parameter as quoted text, which can contain one or more of the following parameters:  
+`/required` tells the agent that the input field cannot be empty;  
+`/placeholder` the placeholder of the input field;   
+`/title Some text` which will be shown as title on top of the input field. 
+
+On the click of the main button the value of the field is printed before the agent exit (ex. `some`).
 
 Example command:  
-`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type input -accessory_view_payload "Enter your name" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type input -accessory_view_payload "/placeholder Enter your name /title Name field /required" -main_button_label "OK"`
 </details>
 
 <details>
  <summary>Secured input</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_secured_input.png" alt="Secured input example" width="641" height="278">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_secured_input.png" alt="Secured input example" width="641" height="278">
 
-To display a secured input style pop-up pass `-accessory_view_type securedinput` parameter.
+To display a secure input style pop-up pass `-accessory_view_type secureinput` parameter.
 
-Secured input has a mandatory `-accessory_view_payload` parameter as quoted text, which will show as a placeholder for secured input field.
+**Deprecated since 2.3.0**  
+~~Secure input has a mandatory `-accessory_view_payload` parameter as quoted text that represents the placeholder of the field.~~
+
+Secure input has a mandatory `-accessory_view_payload` parameter as quoted text, which can contain one or more of the following parameters:  
+`/required` tells the agent that the input field cannot be empty;  
+`/placeholder` the placeholder of the input field;   
+`/title Some text` which will be shown as title on top of the input field. 
+
+On the click of the main button the value of the field is printed before the agent exit (ex. `some`).
 
 Example command:  
-`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type securedinput -accessory_view_payload "Enter password" -main_button_label "OK"`
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type secureinput -accessory_view_payload "/placeholder Enter password /title Password /required" -main_button_label "OK"`
 </details>
 
 <details>
  <summary>Progress bar</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_progressbar.png" alt="Progress bar example" width="641" height="299">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_progressbar.png" alt="Progress bar example" width="641" height="299">
 
 To display a progress bar style pop-up pass `-accessory_view_type progressbar` parameter.
 
@@ -110,8 +132,78 @@ The progress bar could also show an indeterminate behaviour, to do so use `/perc
 
 PN: you can pass from an indeterminate behaviour to a determinate one defining a different `/percent` but not the other way around.  
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/popup_progressbar_done.png" alt="Progress bar example" width="641" height="299">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_progressbar_done.png" alt="Progress bar example" width="641" height="299">
 
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type progressbar -accessory_view_payload "/percent 25 /top_message ProgressBar top message /bottom_message Progress" -main_button_label "OK"`
+</details>
+
+<details>
+ <summary>Drop down (available from v2.3.0)</summary>
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/drop_down_1.png" alt="Drop down selector box example" width="600" height="258"> 
+
+To display a drop down style selector pass `-accessory_view_type dropdown` parameter.
+
+Drop down has a mandatory `-accessory_view_payload` parameter as quoted text, which provide data to the drop down selector box.
+
+Payload parameter must contain at least `/list ITEM` string, which will determine at least one possible choice for the selector. Any other item for the drop down selector can be added after a "new line" escaping char "\n" (Example: "/list ITEM\nITEM\nITEM").
+It can also contain following optional control strings:  
+`/selected INDEX` integer index (first item is 0) which will select the related item from the passed array;  
+`/placeholder Some text` which will be shown as placeholder if no selection has been made;  
+`/title Some text` which will be shown as title for the drop down selector.  
+  
+On the click of the main button the index of the selected item is printed before the agent exit (ex. `0`).
+
+Example command:  
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type dropdown -accessory_view_payload "/list First\nSecond\nThird /selected 0"`
+
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/drop_down_2.png" alt="Drop down selector box example" width="600" height="258"> 
+</details>
+
+<details>
+ <summary>HTML (available from v2.3.0)</summary>
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/html.png" alt="Parsed HTML example" width="600" height="350"> 
+
+To display an HTML formatted text pass `-accessory_view_type html` parameter.
+
+HTML accessory view has a mandatory `-accessory_view_payload` parameter as quoted text, which provide the HTML formatted text that needs to be shown.  
+This text supports all the possible style customisation available for [NSAttributedString](https://developer.apple.com/documentation/foundation/nsattributedstring/key).
+
+Example command:  
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type html -accessory_view_payload "<h1>Hello, world!</h1>this is a line of text<br><br><code>this is a code block<br>this is the second line of a code block</code><br>this is <span style="color: #ff0000">red</span> text"`
+</details>
+
+<details>
+ <summary>HTML White box (available from v2.3.0)</summary>
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/html_whitebox.png" alt="Parsed HTML in a white box example" width="600" height="350"> 
+
+To display an HTML formatted text inside a white box pass `-accessory_view_type htmlwhitebox` parameter.
+
+HTML White box accessory view has a mandatory `-accessory_view_payload` parameter as quoted text, which provide the HTML formatted text that needs to be shown.  
+This text supports all the possible style customisation available for [NSAttributedString](https://developer.apple.com/documentation/foundation/nsattributedstring/key).
+
+Example command:  
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type htmlwhitebox -accessory_view_payload "<h1>Hello, world!</h1>this is a line of text<br><br><code>this is a code block<br>this is the second line of a code block</code><br>this is <span style="color: #ff0000">red</span> text"`
+</details>
+
+<details>
+ <summary>Checklist (available from v2.3.0)</summary>
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/checklist_1.png" alt="Checklist example" width="600" height="258"> 
+
+To display a list of elements with check boxes pass `-accessory_view_type checklist` parameter.
+
+Checklist has a mandatory `-accessory_view_payload` parameter as quoted text, which provide the data to be shown.
+
+Payload parameter must contain at least `/list ITEM` string, which will determine at least one possible choice for the selector. Any other item for the checklist can be added after a "new line" escaping char "\n" (Example: "/list ITEM\nITEM\nITEM").
+It can also contain following optional control strings:  
+`/required` to make at least the selection of one element mandatory (pop-up main button disabled);  
+`/complete` to make the selection of all the item of the checklist mandatory (this override the `/required` control string);   
+`/title Some text` which will be shown as title for the checklist.  
+
+On the click of the main button the indexes of the selected items are printed before the agent exit (ex. `0 2 3`).
+
+Example command:  
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type checklist -accessory_view_payload "/list First\nSecond\nThird /required"`
+
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/checklist_2.png" alt="Checklist example" width="600" height="258"> 
 </details>

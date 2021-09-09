@@ -3,6 +3,7 @@
   * [Configuration mode](https://github.com/IBM/mac-ibm-notifications/wiki/Configuration-mode)
   * [Pop-up UI Accessory Views](https://github.com/IBM/mac-ibm-notifications/wiki/Pop-up-UI-Accessory-Views)
   * [Onboarding UI Workflow](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow)
+  * [Alert UI Configuration](https://github.com/IBM/mac-ibm-notifications/wiki/Alert-UI)
   * [Special arguments](https://github.com/IBM/mac-ibm-notifications/wiki/Special-arguments)
   * [Deep link usage](https://github.com/IBM/mac-ibm-notifications/wiki/Deep-link-usage)
   * [Script Examples](https://github.com/IBM/mac-ibm-notifications/wiki/Script-Examples)

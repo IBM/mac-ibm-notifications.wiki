@@ -1,10 +1,11 @@
 **IBM Notifier** (Mac@IBM Notifications) is an open sourced project aimed at helping systems administrators send communications to end-user devices.
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Cover.png" alt="White box example" width="641" height="598">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Home/cover.png" alt="White box example" width="641" height="598">
 
 **IBM Notifier** (Mac@IBM Notifications) provides three different UI:
 * Pop-up
 * Notification banner
+* Notification alert
 * Onboarding
 
 It works through command line invocation and deep links.

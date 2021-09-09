@@ -1,13 +1,13 @@
 In the follow images you can see all the customizable elements for each **UI**.
 
 ### Pop-up
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup.png" alt="White box example" width="641" height="598">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup.png" alt="Popup example" width="641" height="598">
 
-### Notification banner
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banner.png" alt="White box example" width="595" height="330">
+### Notification banner/alert
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banners/banner.png" alt="Banner example" width="595" height="330">
 
 ### Onboarding
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/onboarding_1.png" alt="White box example" width="678" height="555">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Onboarding/onboarding_1.png" alt="Onboarding example" width="678" height="555">
 
 Please see more [HERE](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow) about the Onboarding UI.
 ## Syntax
@@ -225,6 +225,22 @@ The available arguments list varies based on the type of UI you're trying to sho
 
 </details>
 
+<details>
+  <summary> -secondary_accessory_view_type (available from v2.3.0)</summary>
+
+      Same as for the -accessory_view_type argument.
+
+</details>
+
+<details>
+  <summary> -secondary_accessory_view_payload (available from v2.3.0)</summary>
+
+      Value: "text"
+      
+      Same as for the -accessory_view_payload argument.
+
+</details>
+
 For more details about the available Accessory Views for the Pop-up UI please see [here](https://github.ibm.com/Mac-At-IBM/notification-agent/wiki/Popup-UI-Accessory-Views).
 <details>
   <summary> -help_button_cta_type </summary>
@@ -283,6 +299,34 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
 </details>
 
+<details>
+  <summary> -miniaturizable (available from v2.3.0)</summary>
+
+      Value: nil
+
+      Flag that allows the UI to show the "miniaturize" button for the pop-up window.
+
+      Example: -miniaturizable
+
+</details>
+
+<details>
+  <summary> -position (available from v2.2.0)</summary>
+
+      Value: "text"
+
+      Tells the app where to place the pop-up window.   
+      Value:
+      - center  
+      - top_left  
+      - top_right  
+      - bottom_left  
+      - bottom_right  
+
+      Example: -position center
+
+</details>
+
 ## Return values
 * 0 - Main button clicked.
 * 1 - Internal error.
@@ -307,3 +351,4 @@ For more details about the available Accessory Views for the Pop-up UI please se
 ## Notes
 * **IBM Notifier** (Mac@IBM Notifications) provides also a configuration mode that let's the admin define some useful default values, please read more about [here](https://github.com/IBM/mac-ibm-notifications/wiki/Configuration-mode).
 * You can find some useful special arguments [here](https://github.com/IBM/mac-ibm-notifications/wiki/Special-arguments).
+* The Alert UI needs additional configuration profile configuration to work properly. Please read more [here](https://github.com/IBM/mac-ibm-notifications/wiki/Alert-UI).
