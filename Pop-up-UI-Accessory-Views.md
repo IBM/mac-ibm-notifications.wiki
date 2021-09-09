@@ -3,7 +3,7 @@
 <details>
  <summary>Whitebox</summary>
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_whitebox.png" alt="White box example" width="641" height="275">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_whitebox.png" alt="White box example" width="641" height="275">
 
 To display a whitebox style pop-up pass `-accessory_view_type whitebox` parameter.
 
@@ -14,7 +14,7 @@ Example command:
 
 Whitebox also supports a Markdown styled text as a payload, it will render all supported Markdown flavors.
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_whitebox_markdown.png" alt="White box markdown example" width="641" height="311">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_whitebox_markdown.png" alt="White box markdown example" width="641" height="311">
 
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type whitebox -accessory_view_payload "## This is markdown\n  **It's cool**\n _It supports all major flavors_" -main_button_label "OK"`
@@ -23,7 +23,7 @@ Example command:
 
 <details>
  <summary>Timer</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_timer.png" alt="Timer example" width="641" height="275">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_timer.png" alt="Timer example" width="641" height="275">
 
 To display a timer style pop-up pass `-accessory_view_type timer` parameter.
 
@@ -36,7 +36,7 @@ Example command:
 
 <details>
  <summary>Image</summary>
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_image.png" alt="Image example" width="641" height="534">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_image.png" alt="Image example" width="641" height="534">
 
 To display an image style pop-up pass `-accessory_view_type image` parameter.
 
@@ -52,7 +52,7 @@ Example command:
 
 <details>
  <summary>Video</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_video.png" alt="Video example" width="641" height="507">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_video.png" alt="Video example" width="641" height="507">
 
 To display a video style pop-up pass `-accessory_view_type video` parameter.
 
@@ -73,7 +73,7 @@ Example command:
 
 <details>
  <summary>Input</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_input.png" alt="Input example" width="641" height="278">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_input.png" alt="Input example" width="641" height="278">
 
 To display an input style pop-up pass `-accessory_view_type input` parameter.
 
@@ -93,7 +93,7 @@ Example command:
 
 <details>
  <summary>Secured input</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_secured_input.png" alt="Secured input example" width="641" height="278">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_secured_input.png" alt="Secured input example" width="641" height="278">
 
 To display a secure input style pop-up pass `-accessory_view_type secureinput` parameter.
 
@@ -113,7 +113,7 @@ Example command:
 
 <details>
  <summary>Progress bar</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_progressbar.png" alt="Progress bar example" width="641" height="299">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_progressbar.png" alt="Progress bar example" width="641" height="299">
 
 To display a progress bar style pop-up pass `-accessory_view_type progressbar` parameter.
 
@@ -132,7 +132,7 @@ The progress bar could also show an indeterminate behaviour, to do so use `/perc
 
 PN: you can pass from an indeterminate behaviour to a determinate one defining a different `/percent` but not the other way around.  
 
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/popup_progressbar_done.png" alt="Progress bar example" width="641" height="299">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_progressbar_done.png" alt="Progress bar example" width="641" height="299">
 
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type progressbar -accessory_view_payload "/percent 25 /top_message ProgressBar top message /bottom_message Progress" -main_button_label "OK"`
@@ -140,7 +140,7 @@ Example command:
 
 <details>
  <summary>Drop down (available from v2.3.0)</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/drop_down_1.png" alt="Drop down selector box example" width="600" height="258"> 
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/drop_down_1.png" alt="Drop down selector box example" width="600" height="258"> 
 
 To display a drop down style selector pass `-accessory_view_type dropdown` parameter.
 
@@ -157,12 +157,12 @@ On the click of the main button the index of the selected item is printed before
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type dropdown -accessory_view_payload "/list First\nSecond\nThird /selected 0"`
 
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/drop_down_2.png" alt="Drop down selector box example" width="600" height="258"> 
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/drop_down_2.png" alt="Drop down selector box example" width="600" height="258"> 
 </details>
 
 <details>
  <summary>HTML (available from v2.3.0)</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/html.png" alt="Parsed HTML example" width="600" height="350"> 
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/html.png" alt="Parsed HTML example" width="600" height="350"> 
 
 To display an HTML formatted text pass `-accessory_view_type html` parameter.
 
@@ -175,7 +175,7 @@ Example command:
 
 <details>
  <summary>HTML White box (available from v2.3.0)</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/html_whitebox.png" alt="Parsed HTML in a white box example" width="600" height="350"> 
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/html_whitebox.png" alt="Parsed HTML in a white box example" width="600" height="350"> 
 
 To display an HTML formatted text inside a white box pass `-accessory_view_type htmlwhitebox` parameter.
 
@@ -188,7 +188,7 @@ Example command:
 
 <details>
  <summary>Checklist (available from v2.3.0)</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/checklist_1.png" alt="Checklist example" width="600" height="258"> 
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_1.png" alt="Checklist example" width="600" height="258"> 
 
 To display a list of elements with check boxes pass `-accessory_view_type checklist` parameter.
 
@@ -205,5 +205,5 @@ On the click of the main button the indexes of the selected items are printed be
 Example command:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type checklist -accessory_view_payload "/list First\nSecond\nThird /required"`
 
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popups/checklist_2.png" alt="Checklist example" width="600" height="258"> 
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_2.png" alt="Checklist example" width="600" height="258"> 
 </details>
