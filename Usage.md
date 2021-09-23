@@ -159,9 +159,10 @@ The available arguments list varies based on the type of UI you're trying to sho
 
       Value: "text"
 
-      A mandatory URL if [ link ] cta type defined, optional if [ exitlink ] cta defined.
+      A mandatory URL if [ link ] cta type defined, you can leave it empty if [ exitlink ] cta defined.
 
-      Example: -tertiary_button_cta_payload "URL"
+      Example: -tertiary_button_cta_type link -tertiary_button_cta_payload "URL"
+      Example 2: -tertiary_button_cta_type exitlink -tertiary_button_cta_payload ""
 
 </details>
 
