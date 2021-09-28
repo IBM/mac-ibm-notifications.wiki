@@ -17,6 +17,7 @@ The admin will define pages with a structured model based on JSON format.
 | mediaType | NO | String - [MediaType](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#mediatype) | The type of the media that you want to show. |
 | mediaPayload | NO | String - [MediaPayload](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#mediapayload) | The payload related to the chosen media type. |
 | infoSection | NO | [InfoSection](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#infosection) | The info section that will be showed with a click on the info button. |
+| topIcon (from v.2.4.0) | NO | String | The local/remote url to a custom icon that will appear above page's title. |
 
 ### MediaType
 
@@ -48,7 +49,8 @@ The admin will define pages with a structured model based on JSON format.
          "subtitle":"First page's subtitle",
          "body":"First page's body",
          "mediaType":"image",
-         "mediaPayload":"http://image.address"
+         "mediaPayload":"http://image.address",
+         "topIcon":"http://image.address"
       },
       {
          "title":"First page's title",
