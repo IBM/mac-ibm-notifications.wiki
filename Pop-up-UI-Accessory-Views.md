@@ -125,6 +125,7 @@ It can also contain following optional control strings:
 `/bottom_message Some message` which will be shown in the dialog just below the progress bar itself;  
 `/user_interruption_allowed true` which will display a **Cancel** button during the progress;  
 `/user_interaction_enabled true` which will display all the defined buttons for the pop-up even if the progress bar has not finished yet.
+`/exit_on_completion true` (available from v2.4.0) which will make the pop-up UI automatically exit at the end of the progress.
 
 To control progress on the progress bar you can pass `/percent number`, which can be anything between 0 and 100 at which point the progress is finished and all the buttons passed at the beginning will be shown. You can also dynamically update `/top_message` and `/bottom_message` values.
 
