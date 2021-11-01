@@ -1,4 +1,4 @@
-**IBM Notifier** (Mac@IBM Notifications) is an open sourced project aimed at helping systems administrators send communications to end-user devices.
+**IBM Notifier** (Mac@IBM Notifications) is an open source project aimed at helping systems administrators send communications to end-user devices.
 
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Home/cover.png" alt="White box example" width="641" height="598">
 
