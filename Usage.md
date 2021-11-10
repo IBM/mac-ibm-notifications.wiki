@@ -312,6 +312,17 @@ For more details about the available Accessory Views for the Pop-up UI please se
 </details>
 
 <details>
+  <summary> -force_light_mode (available from v2.5.0)</summary>
+
+      Value: nil
+
+      Flag that force the UI in light mode.
+
+      Example: -force_light_mode
+
+</details>
+
+<details>
   <summary> -position (available from v2.2.0)</summary>
 
       Value: "text"
