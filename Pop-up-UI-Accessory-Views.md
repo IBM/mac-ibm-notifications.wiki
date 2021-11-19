@@ -199,7 +199,8 @@ Payload parameter must contain at least `/list ITEM` string, which will determin
 It can also contain following optional control strings:  
 `/required` to make at least the selection of one element mandatory (pop-up main button disabled);  
 `/complete` to make the selection of all the item of the checklist mandatory (this override the `/required` control string);   
-`/title Some text` which will be shown as title for the checklist.  
+`/title Some text` which will be shown as title for the checklist;
+`/radio` (available from v2.5.0) to transform the list of checkboxes in a list of mutual exclusive selection radio buttons.   
 
 On the click of the main button the indexes of the selected items are printed before the agent exit (ex. `0 2 3`).
 
@@ -207,4 +208,8 @@ Example command:
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type checklist -accessory_view_payload "/list First\nSecond\nThird /required"`
 
  <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_2.png" alt="Checklist example" width="600" height="323"> 
+
+ `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type checklist -accessory_view_payload "/list First\nSecond\nThird /radio"`
+
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_3.png" alt="Checklist example radio buttons" width="600" height="323"> 
 </details>
