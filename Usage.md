@@ -339,12 +339,24 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
 </details>
 
+## Banner/Alert UI additional arguments
+
+<details>
+  <summary> -notification_image (available from v2.5.0)</summary>
+
+      Value: "text"
+
+      Custom notification alert/banner attachment (image). It supports remote link, local path and base64 encoded image.
+
+      Example: -notification_image "~/path/to/image.png"
+</details>
+
 ## Return values
 * 0 - Main button clicked.
 * 1 - Internal error.
 * 2 - Secondary button clicked.
 * 3 - Tertiary button clicked.
-* 4 - Timeout. (Available from version **2.0.0**)
+* 4 - Timeout. (available from  v2.0.0)
 * 200 - Untracked success.
 * 201 - Received SigInt.
 * 239 - User dismissed the notification banner/onboarding window.
