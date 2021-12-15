@@ -180,7 +180,7 @@ The available arguments list varies based on the type of UI you're trying to sho
 </details>
 
 <details>
-  <summary> -title_size </summary>
+  <summary> -title_size (available from v2.5.0)</summary>
 
       Value: integer
 
@@ -202,7 +202,7 @@ The available arguments list varies based on the type of UI you're trying to sho
 </details>
 
 <details>
-  <summary> -icon_width </summary>
+  <summary> -icon_width (available from v2.5.0)</summary>
 
       Value: integer
 
@@ -213,7 +213,7 @@ The available arguments list varies based on the type of UI you're trying to sho
 </details>
 
 <details>
-  <summary> -icon_height </summary>
+  <summary> -icon_height (available from v2.5.0)</summary>
 
       Value: "text"
 
