@@ -180,6 +180,17 @@ The available arguments list varies based on the type of UI you're trying to sho
 </details>
 
 <details>
+  <summary> -title_size </summary>
+
+      Value: integer
+
+      The title font size
+
+      Example: -title_size 16
+
+</details>
+
+<details>
   <summary> -icon_path </summary>
 
       Value: "text"
@@ -187,6 +198,28 @@ The available arguments list varies based on the type of UI you're trying to sho
       The custom icon path defined for this notification (Available only for "popup" UI type)
 
       Example: -icon_path "~/Icon/Path.png"
+
+</details>
+
+<details>
+  <summary> -icon_width </summary>
+
+      Value: integer
+
+      The custom icon width defined for this notification (Max. 150px)
+
+      Example: -icon_width 150
+
+</details>
+
+<details>
+  <summary> -icon_height </summary>
+
+      Value: "text"
+
+      The custom icon height defined for this notification (Max. 300px)
+
+      Example: -icon_height 300
 
 </details>
 
