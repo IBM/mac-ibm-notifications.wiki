@@ -372,6 +372,18 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
 </details>
 
+<details>
+  <summary> -popup_reminder (available from v2.5.0)</summary>
+
+      Value: "text"
+      
+      A text payload to define the behavior of an optional reminder for the pop-up. The reminder is basically a timer at the end of which the pop-up is pushed again on top of the view hierarchy on screen. 
+      The payload format is: "/timeinterval <TIME_IN_SECONDS> /silent /repeat"
+
+      Example: -popup_reminder "/timeinterval 300"
+
+</details>
+
 ## Banner/Alert UI additional arguments
 
 <details>
