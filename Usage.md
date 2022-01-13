@@ -275,7 +275,7 @@ The available arguments list varies based on the type of UI you're trying to sho
 
 </details>
 
-For more details about the available Accessory Views for the Pop-up UI please see [here](https://github.ibm.com/Mac-At-IBM/notification-agent/wiki/Popup-UI-Accessory-Views).
+For more details about the available Accessory Views for the Pop-up UI please see [here](https://github.com/IBM/mac-ibm-notifications/wiki/Pop-up-UI-Accessory-Views).
 <details>
   <summary> -help_button_cta_type </summary>
 
