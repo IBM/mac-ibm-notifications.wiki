@@ -254,7 +254,7 @@ The available arguments list varies based on the type of UI you're trying to sho
       - (from v2.1.0) Text for [ timer ] view type. This will be timer's label. Use "%@" to define timer's position inside the label. Use [ -timeout ] argument to define timer's duration;
       - File path/link for [ image | video ] view type;
       - Text with the format "/percent DOUBLE /top_message TEXT /bottom_message TEXT /user_interaction_enabled BOOL /user_interruption_allowed BOOL" for [ progressbar ] view type;
-      - Text with the format "/placeholder TEXT /title TEXT /value TEXT /required" for the [ input | secureinput ] view type;
+      - Text with the format "/placeholder TEXT /title TEXT /required" for the [ input | secureinput ] view type;
       - Text with the format "/list ITEM\nITEM\nITEM /selected INT /placeholder TEXT /title TEXT" for [ dropdown ] view type;
       - Text with HTML format for [ html | htmlwhitebox ] view type;
       - Text with the format "/list ITEM\nITEM\nITEM /required /complete /title TEXT /radio" for [ checklist ] view type.
