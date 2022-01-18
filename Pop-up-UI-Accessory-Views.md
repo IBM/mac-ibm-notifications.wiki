@@ -83,6 +83,7 @@ To display an input style pop-up pass `-accessory_view_type input` parameter.
 Input has a mandatory `-accessory_view_payload` parameter as quoted text, which can contain one or more of the following parameters:  
 `/required` tells the agent that the input field cannot be empty;  
 `/placeholder` the placeholder of the input field;   
+`/value` the pre filled value of the input field;   
 `/title Some text` which will be shown as title on top of the input field. 
 
 On the click of the main button the value of the field is printed before the agent exit (ex. `some`).
