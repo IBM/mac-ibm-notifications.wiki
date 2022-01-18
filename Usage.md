@@ -234,6 +234,8 @@ The available arguments list varies based on the type of UI you're trying to sho
          - progressbar: progress bar with the starting valued defined in the payload;
          - input: input field;
          - securedinput: secured input field;
+         - dropdown: a drop down style selector;
+         - checklist: a list of elements with check boxes;
 
       The UI type for the needed accessory view.
 
@@ -252,10 +254,15 @@ The available arguments list varies based on the type of UI you're trying to sho
       - (from v2.1.0) Text for [ timer ] view type. This will be timer's label. Use "%@" to define timer's position inside the label. Use [ -timeout ] argument to define timer's duration;
       - File path/link for [ image | video ] view type;
       - Text with the format "/percent DOUBLE /top_message TEXT /bottom_message TEXT /user_interaction_enabled BOOL /user_interruption_allowed BOOL" for [ progressbar ] view type;
-      - Text as placeholder for the [ input | securedInput ] view type.
+      - Text with the format "/placeholder TEXT /title TEXT /value TEXT /required" for the [ input | secureinput ] view type;
+      - Text with the format "/list ITEM\nITEM\nITEM /selected INT /placeholder TEXT /title TEXT" for [ dropdown ] view type;
+      - Text with HTML format for [ html | htmlwhitebox ] view type;
+      - Text with the format "/list ITEM\nITEM\nITEM /required /complete /title TEXT /radio" for [ checklist ] view type.
 
       Example 1: -accessory_view_payload "This is the time left: %@" (from v2.1.0)
-      Example 2: -accessory_view_payload ""/percent 0 /top_message This is the top message /bottom_message This is the bottom message
+      Example 2: -accessory_view_payload "/percent 0 /top_message This is the top message /bottom_message This is the bottom message"
+      Example 3: -accessory_view_payload "/percent indeterminate /top_message This is the top message /bottom_message This is the bottom message"
+      Example 4: -accessory_view_payload "<h1>Hello, world!</h1>this is a line of text<br><br><code>this is a code block<br>this is the second line of a code block</code><br>this is <span style=\"color: #ff0000\">red</span> text".
 
 </details>
 
