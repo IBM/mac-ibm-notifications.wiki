@@ -1,7 +1,7 @@
 The version 2.0.0 introduce a new workflow for **IBM Notifier** (Mac@IBM Notifications), the Onboarding.
 This new UI consist in a fully customisable paged onboarding experience.
 ![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Onboarding/onboarding_2.png)
-The admin will define pages with a structured model based on JSON format.
+The admin will define pages with a structured model based on JSON format. This JSON will be passed to **IBM Notifier** through the `-payload` CLI argument as seen in the [Usage](https://github.com/IBM/mac-ibm-notifications/wiki/Usage) wiki page.
 ## Model
 ### Onboarding Payload
 | Key | Mandatory | Type | Note |

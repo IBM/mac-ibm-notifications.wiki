@@ -13,7 +13,7 @@ Please see more [HERE](https://github.com/IBM/mac-ibm-notifications/wiki/Onboard
 ## Syntax
 `~/IBM\ Notifier.app/Contents/MacOS/IBM\ Notifier [-type] [-payload] [-bar_title] [-title] [-subtitle] [-icon_path] [-accessory_view_type] [-accessory_view_payload] [-main_button_label] [-main_button_cta_type] [-main_button_cta_payload] [-secondary_button_label] [-secondary_button_cta_type] [-secondary_button_cta_payload] [-tertiary_button_label] [-tertiary_button_cta_type] [-tertiary_button_cta_payload] [-help_button_cta_type] [-help_button_cta_payload] [-timeout] [-always_on_top]`
 
-The available arguments list varies based on the type of UI you're trying to show to the end user, except for the `-type` argument of course, in fact some of these are specific for the **Pop-up UI**.
+The available arguments list varies based on the type of UI you're trying to show to the end user, except for the `-type` argument of course, in fact some of these are specific for the **Pop-up UI** or the **Onboarding UI**.
 
 ## Common arguments
 <details>
@@ -27,16 +27,7 @@ The available arguments list varies based on the type of UI you're trying to sho
 
 </details>
 
-<details>
-  <summary> -payload (available from v2.0.0) </summary>
-
-      Value: "text"
-
-      The payload of the onboarding workflow.
-
-      Please see more here: https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow
-
-</details>
+## Pop-up and Banner/Alert UIs common arguments
 
 <details>
   <summary> -title </summary>
@@ -401,6 +392,29 @@ For more details about the available Accessory Views for the Pop-up UI please se
       Custom notification alert/banner attachment (image). It supports remote link, local path and base64 encoded image.
 
       Example: -notification_image "~/path/to/image.png"
+</details>
+
+## Onboarding UI additional arguments
+
+<details>
+  <summary> -payload (available from v2.0.0) </summary>
+
+      Value: "text"
+
+      The payload of the onboarding workflow.
+
+      Please see more here: https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow
+
+</details>
+
+<details>
+  <summary> -always_on_top (available from v2.6.0)</summary>
+
+      Value: nil
+
+      Flag that tells the agent to keep the Onboarding UI always on top of the window hierarchy.
+
+      Example: -always_on_top
 </details>
 
 ## Return values
