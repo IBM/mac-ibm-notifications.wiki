@@ -1,6 +1,9 @@
-The version 2.0.0 introduce a new workflow for **IBM Notifier** (Mac@IBM Notifications), the Onboarding.
-This new UI consist in a fully customisable paged onboarding experience.
-![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Onboarding/onboarding_2.png)
+Since version 2.6.0 Mac@IBM Notifications will use a new Onboarding UI.
+This new UI consist in a fully customisable paged onboarding experience like the [old one](https://github.com/IBM/mac-ibm-notifications/wiki/%5BOLD%5D-Onboarding-UI-Workflow---Deprecated) but with some additional features:
+* Embedding of a matrix of Accessory Views in each page; 
+* Common Progress Bar. 
+
+![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Onboarding/onboarding_3.png)
 The admin will define pages with a structured model based on JSON format. This JSON will be passed to **IBM Notifier** through the `-payload` CLI argument as seen in the [Usage](https://github.com/IBM/mac-ibm-notifications/wiki/Usage) wiki page.
 ## Model
 ### Onboarding Payload
@@ -14,20 +17,17 @@ The admin will define pages with a structured model based on JSON format. This J
 | title | NO* | String | The title of the page |
 | subtitle | NO* | String | The subtitle of the page |
 | body | NO* | String | The body of the page. Supports Markdown format. |
-| mediaType | NO | String - [MediaType](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#mediatype) | The type of the media that you want to show. |
-| mediaPayload | NO | String - [MediaPayload](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#mediapayload) | The payload related to the chosen media type. |
+| accessoryViews | NO | [[[Accessory View](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#accessory-view)]] | A matrix of accessory view elements. |
 | infoSection | NO | [InfoSection](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#infosection) | The info section that will be showed with a click on the info button. |
 | topIcon (from v.2.4.0) | NO | String | The local/remote url to a custom icon that will appear above page's title. |
+| singleChange | NO | BOOL | Set this parameter to `true` if you want the user to not be able to come back to this page once he/she/they clicked on the "Continue" button. |
 
-### MediaType
+### Accessory View
+| Key | Mandatory | Type | Note |
+| --- | --------- | ---- | ---- |
+| type | YES | String | [Accessory View's type](https://github.com/IBM/mac-ibm-notifications/wiki/Pop-up-UI-Accessory-Views). |
+| payload | YES | String | [Accessory View's payload](https://github.com/IBM/mac-ibm-notifications/wiki/Pop-up-UI-Accessory-Views). |
 
-* **image** - for an image;  
-* **video** - for a video;
-
-### MediaPayload
-
-* **URL** - for local and remote assets;  
-* **Base64 encoded string** - for direct image injection;
 
 ### InfoSection
 | Key | Mandatory | Type | Note |
@@ -43,65 +43,85 @@ The admin will define pages with a structured model based on JSON format. This J
 ## Example of JSON
 ```yaml              
 {
+   "progressBarPayload":"/percent 0 /top_message Top Message /bottom_message Bottom Message",
    "pages":[
       {
          "title":"First page's title",
          "subtitle":"First page's subtitle",
          "body":"First page's body",
-         "mediaType":"image",
-         "mediaPayload":"http://image.address",
          "topIcon":"http://image.address"
       },
       {
          "title":"First page's title",
          "subtitle":"First page's subtitle",
          "body":"First page's body",
-         "mediaType":"video",
-         "mediaPayload":"http://video.address"
+         "singleChange":true,
+         "accessoryViews":[
+                            [
+                               {
+                                  "type":"input",
+                                  "payload":"/placeholder Something /title First"
+                               },
+                               {
+                                   "type":"input",
+                                   "payload":"/placeholder Something /title Second"
+                               }
+                             ]
+                          ],
       },
       {
          "title":"First page's title",
          "subtitle":"First page's subtitle",
          "body":"First page's body",
-         "mediaType":"image",
-         "mediaPayload":"base64encodedimage",
+         "accessoryViews":[
+                            [
+                               {
+                                  "type":"dropdown",
+                                  "payload":"/list One\nTwo\nThree /title First"
+                               },
+                               {
+                                   "type":"dropdown",
+                                   "payload":"/list One\nTwo\nThree /title Second"
+                               }
+                             ]
+                          ],
          "infoSection":{
-            "fields":[
-               {
-                  "label":"First label only"
-               },
-               {
-                  "label":"Second label only"
-               },
-               {
-                  "label":"Third label only"
-               }
-            ]
-         }
+                          "fields":[
+                                      {
+                                         "label":"First label only"
+                                      },
+                                      {
+                                         "label":"Second label only"
+                                      },
+                                      {
+                                         "label":"Third label only"
+                                      }
+                                   ]
+                       }
       },
       {
          "title":"First page's title",
          "subtitle":"First page's subtitle",
          "body":"First page's body",
          "infoSection":{
-            "fields":[
-               {
-                  "label":"First label",
-                  "description":"First description"
-               },
-               {
-                  "label":"Second label",
-                  "description":"Second description"
-               },
-               {
-                  "label":"Third label",
-                  "description":"Third description"
-               }
-            ]
-         }
+                          "fields":[
+                                      {
+                                         "label":"First label"
+                                         "description":"First description"
+                                      },
+                                      {
+                                         "label":"Second label"
+                                         "description":"Second description"
+                                      },
+                                      {
+                                         "label":"Third label"
+                                         "description":"Third label"
+                                      }
+                                   ]
+                       }
       }
    ]
 }
 ```
 ## Example of command line invocation
-`~/Applications/IBM\ Notifier.app/Contents/MacOS/IBM\ Notifier -type onboarding -payload "{\"pages\":[{\"title\":\"First page's title\",\"subtitle\":\"First page's subtitle\",\"body\":\"First page's body\",\"mediaType\":\"image\",\"mediaPayload\":\"http://image.address\"}]}"`
+`~/Applications/IBM\ Notifier.app/Contents/MacOS/IBM\ Notifier -type onboarding -payload "{\"pages\":[{\"title\":\"First page's title\",\"subtitle\":\"First page's subtitle\",\"body\":\"First page's body\"}]}"`
