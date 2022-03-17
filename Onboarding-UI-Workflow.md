@@ -28,6 +28,10 @@ The admin will define pages with a structured model based on JSON format. This J
 | type | YES | String | [Accessory View's type](https://github.com/IBM/mac-ibm-notifications/wiki/Pop-up-UI-Accessory-Views). |
 | payload | YES | String | [Accessory View's payload](https://github.com/IBM/mac-ibm-notifications/wiki/Pop-up-UI-Accessory-Views). |
 
+**When using a Matrix of Accessory Views please be aware of**:
+* Accessory View will be rendered in rows;
+* IBM Notifier doesn't currently check if all the Accessory Views included in the matrix will have enought space to be rendered;
+* Image and Video Accessory Views must be placed in the last available row of the matrix.
 
 ### InfoSection
 | Key | Mandatory | Type | Note |
