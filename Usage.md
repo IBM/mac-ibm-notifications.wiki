@@ -19,7 +19,7 @@ The available arguments list varies based on the type of UI you're trying to sho
 <details>
   <summary> -type (Mandatory)</summary>
 
-      Value: [ popup | banner | onboarding (available from v2.0.0) ]
+      Value: [ popup | banner | alert | onboarding (available from v2.0.0) ]
 
       The UI type of the notification.
 
