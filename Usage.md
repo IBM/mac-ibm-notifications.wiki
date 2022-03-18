@@ -225,6 +225,8 @@ The available arguments list varies based on the type of UI you're trying to sho
          - progressbar: progress bar with the starting valued defined in the payload;
          - input: input field;
          - securedinput: secured input field;
+         - html: text in html format;
+         - htmlwhitebox: white box with text in html format;
          - dropdown: a drop down style selector;
          - checklist: a list of elements with check boxes;
 
