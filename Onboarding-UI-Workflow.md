@@ -4,7 +4,10 @@ This new UI consist in a fully customisable paged onboarding experience like the
 * Common Progress Bar. 
 
 ![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Onboarding/onboarding_3.png)
-The admin will define pages with a structured model based on JSON format. This JSON will be passed to **IBM Notifier** through the `-payload` CLI argument as seen in the [Usage](https://github.com/IBM/mac-ibm-notifications/wiki/Usage) wiki page.
+The admin will define pages with a structured model based on JSON format. This JSON will be passed to **IBM Notifier** through the `-payload` CLI argument as seen in the [Usage](https://github.com/IBM/mac-ibm-notifications/wiki/Usage) wiki page.  
+
+The app will write the result of the selections/inputs made by the user on the visible accessory views on a property list file called **IBM_Notifier_Onboarding.plist** placed in `~/.ibmnotifier/` hidden folder.
+
 ## Model
 ### Onboarding Payload
 | Key | Mandatory | Type | Note |
