@@ -385,6 +385,17 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
 </details>
 
+<details>
+  <summary> -retain_values (available from v2.7.0)</summary>
+
+      Value: nil
+      
+      Flag that tells the agent to print the available accessory view outputs on any exit (main or secondary button clicked).
+
+      Example: -retain_values
+
+</details>
+
 ## Banner/Alert UI additional arguments
 
 <details>
