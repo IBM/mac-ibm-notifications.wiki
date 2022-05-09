@@ -420,6 +420,16 @@ For more details about the available Accessory Views for the Pop-up UI please se
       Example: -always_on_top
 </details>
 
+<details>
+  <summary> -hide_title_bar_buttons (available from v2.7.0)</summary>
+
+      Value: nil
+
+      Flag that tells the agent to remove the title bar buttons for the Onbording UI.
+
+      Example: -hide_title_bar_buttons
+</details>
+
 ## Return values
 * 0 - Main button clicked.
 * 1 - Internal error.
