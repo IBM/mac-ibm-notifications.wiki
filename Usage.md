@@ -186,7 +186,8 @@ The available arguments list varies based on the type of UI you're trying to sho
 
       Value: "text"
 
-      The custom icon path defined for this notification (Available only for "popup" UI type)
+      The local or remote URL for a custom icon defined for this notification. Despite the name it does accept also base64 encoded images.
+      Remote URL and Base64 images support has been implemented in v2.7.0.
 
       Example: -icon_path "~/Icon/Path.png"
 
