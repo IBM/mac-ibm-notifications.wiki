@@ -337,6 +337,15 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
       Example: -warning_button_visibility hidden
 
+      To change the warning button visibility while it is showed to the end user you just need to feed the IBM Notifier process with "/warning_button_visibility <STATE>".
+
+      Interactive Mode Example (while IBM Notifier is running): /warning_button_visibility hidden
+
+      Available states for interactive mode:
+          - visible
+          - hidden
+          - expand
+
 </details>
 
 <details>
