@@ -302,6 +302,44 @@ For more details about the available Accessory Views for the Pop-up UI please se
 </details>
 
 <details>
+  <summary> -warning_button_cta_type </summary>
+
+      Value:
+         - link: trigger the url defined in the payload;
+         - infopopup: shows an info pop-up with the text defined in the payload;
+
+      The call to action type for the warning button.
+
+      Example: -warning_button_cta_type link
+
+</details>
+
+<details>
+  <summary> -warning_button_cta_payload </summary>
+
+      Value: "text"
+
+      An URL for [ link ] cta type or text for [ infopopup ] cta type.
+
+      Example: -warning_button_cta_payload "https://www.ibm.com"
+
+</details>
+
+<details>
+  <summary> -warning_button_visibility </summary>
+
+      Value:
+         - visible;
+         - hidden;
+
+      Since the warning button visibility is interactive this is the initial visibility state of the button.  
+      If not set by default it's visible.  
+
+      Example: -warning_button_visibility hidden
+
+</details>
+
+<details>
   <summary> -always_on_top </summary>
 
       Value: nil
