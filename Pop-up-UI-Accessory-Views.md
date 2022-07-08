@@ -198,6 +198,7 @@ Checklist has a mandatory `-accessory_view_payload` parameter as quoted text, wh
 
 Payload parameter must contain at least `/list ITEM` string, which will determine at least one possible choice for the selector. Any other item for the checklist can be added after a "new line" escaping char "\n" (Example: "/list ITEM\nITEM\nITEM").
 It can also contain following optional control strings:  
+`/preselection ITEM_INDEX ITEM_INDEX` to pass to the accessory view an array of preselected indexes;
 `/required` to make at least the selection of one element mandatory (pop-up main button disabled);  
 `/complete` to make the selection of all the item of the checklist mandatory (this override the `/required` control string);   
 `/title Some text` which will be shown as title for the checklist;
