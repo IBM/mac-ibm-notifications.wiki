@@ -17,6 +17,21 @@ This profile will target the agent bundle identifier (`com.ibm.cio.notifier` in 
 * deeplinkSecurity = YES
 * deeplinkSecurityKey = YOUR_JWT_PUBLIC_KEY
 
+Payload Example:
+```<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>deeplinkSecurity</key>
+    <true/>
+    <key>deeplinkSecurityKey</key>
+    <string>-----BEGIN PUBLIC KEY-----
+HERE YOUR PUBLIC KEY
+-----END PUBLIC KEY-----</string>
+</dict>
+</plist>
+```
+
 The resultant config profile should look like this:
 
 <img src="https://github.com/IBM/mac-ibm-notifications/raw/main/Images/DeepLinks/deeplink_config.png" alt="White box example" width="441" height="389">
