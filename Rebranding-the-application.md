@@ -28,6 +28,6 @@ Inside Finder you will see all the icons used by the app.
 
 ![](https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Rebranding/rebranding-6.png)
 
-2. To change the default pop-up icon, in Project Navigator select and right click folder `Notification Agent Popups -> Assets.xcassets`, choose option `Show in Finder` and replace file `512x512@2x.pdf` inside `Common -> default_icon.imageset` folder with your custom icon file. The file name **must be the same** as the original file, and for best result we recommend keeping the resolution at 1024x1024 pixels 
+1. To change the default pop-up icon, in Project Navigator select `Notification Agent Popups -> Assets.xcassets`, select `Common -> default_icon` asset and replace all the assets inside with a simple drag and drop of the new ones. For best result we recommend keeping the 1xresolution at 128x128 pixels.
 
 To provide custom **Privacy Policy** and **Terms & Conditions** statements see [Here](https://github.com/IBM/mac-ibm-notifications/wiki/Terms-and-privacy)
