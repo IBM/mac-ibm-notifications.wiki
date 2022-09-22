@@ -2,8 +2,9 @@
 
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Home/cover.png" alt="White box example" width="641" height="598">
 
-**IBM Notifier** (Mac@IBM Notifications) provides three different UIs:
+**IBM Notifier** (Mac@IBM Notifications) provides five different UIs:
 * Pop-up
+* SystemAlert
 * Notification banner
 * Notification alert
 * Onboarding

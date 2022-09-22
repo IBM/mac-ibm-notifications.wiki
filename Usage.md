@@ -3,6 +3,9 @@ In the follow images you can see all the customizable elements for each **UI**.
 ### Pop-up
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup.png" alt="Popup example" width="641" height="598">
 
+### SystemAlert
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/SystemAlert/systemalert.png" alt="SystemAlert example" width="616" height="936">
+
 ### Notification banner/alert
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banners/banner.png" alt="Banner example" width="595" height="330">
 
@@ -27,7 +30,7 @@ The available arguments list varies based on the type of UI you're trying to sho
 
 </details>
 
-## Pop-up and Banner/Alert UIs common arguments
+## Pop-up, Banner/Alert and SystemAlert UIs common arguments
 
 <details>
   <summary> -title </summary>
@@ -486,6 +489,31 @@ For more details about the available Accessory Views for the Pop-up UI please se
       Flag that tells the agent to remove the title bar buttons for the Onbording UI.
 
       Example: -hide_title_bar_buttons
+</details>
+
+## SystemAlert UI additional arguments
+
+<details>
+  <summary> -silent</summary>
+
+      Value: nil
+
+      Flag that tells the UI to not produce any sound when appear.
+
+      Example: -silent
+
+</details>
+
+<details>
+  <summary> -show_suppression_button</summary>
+
+      Value: nil
+
+      Flag that tells the UI to show the default suppress notification button on the bottom of the UI. 
+      If checked by the user the process will print `suppress` in the output pipe and then exit.
+
+      Example: -show_suppression_button
+
 </details>
 
 ## Return values
