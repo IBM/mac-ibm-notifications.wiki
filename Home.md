@@ -4,7 +4,7 @@
 
 **IBM Notifier** (Mac@IBM Notifications) provides five different UIs:
 * Pop-up
-* SystemAlert
+* SystemAlert (available from v2.9.0)
 * Notification banner
 * Notification alert
 * Onboarding
