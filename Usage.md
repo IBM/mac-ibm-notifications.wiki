@@ -4,7 +4,7 @@ In the follow images you can see all the customizable elements for each **UI**.
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup.png" alt="Popup example" width="641" height="598">
 
 ### SystemAlert
-<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/SystemAlert/systemalert.png" alt="SystemAlert example" width="616" height="936">
+<img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/SystemAlert/systemalert.png" alt="SystemAlert example" width="500" height="731">
 
 ### Notification banner/alert
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Banners/banner.png" alt="Banner example" width="595" height="330">
