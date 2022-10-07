@@ -56,12 +56,12 @@ The app will write the result of the selections/inputs made by the user on the v
          "title":"First page's title",
          "subtitle":"First page's subtitle",
          "body":"First page's body",
-         "topIcon":"http://image.address"
+         "topIcon":"http://image.address/"
       },
       {
-         "title":"First page's title",
-         "subtitle":"First page's subtitle",
-         "body":"First page's body",
+         "title":"Second page's title",
+         "subtitle":"Second page's subtitle",
+         "body":"Second page's body",
          "singleChange":true,
          "accessoryViews":[
                             [
@@ -74,12 +74,12 @@ The app will write the result of the selections/inputs made by the user on the v
                                    "payload":"/placeholder Something /title Second"
                                }
                              ]
-                          ],
+                          ]
       },
       {
-         "title":"First page's title",
-         "subtitle":"First page's subtitle",
-         "body":"First page's body",
+         "title":"Third page's title",
+         "subtitle":"Third page's subtitle",
+         "body":"Third page's body",
          "accessoryViews":[
                             [
                                {
@@ -107,21 +107,21 @@ The app will write the result of the selections/inputs made by the user on the v
                        }
       },
       {
-         "title":"First page's title",
-         "subtitle":"First page's subtitle",
-         "body":"First page's body",
+         "title":"Fourth page's title",
+         "subtitle":"Fourth page's subtitle",
+         "body":"Fourth page's body",
          "infoSection":{
                           "fields":[
                                       {
-                                         "label":"First label"
+                                         "label":"First label",
                                          "description":"First description"
                                       },
                                       {
-                                         "label":"Second label"
+                                         "label":"Second label",
                                          "description":"Second description"
                                       },
                                       {
-                                         "label":"Third label"
+                                         "label":"Third label",
                                          "description":"Third label"
                                       }
                                    ]
