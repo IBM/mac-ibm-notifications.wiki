@@ -12,6 +12,7 @@ The app will write the result of the selections/inputs made by the user on the v
 ### Onboarding Payload
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
+| progressBarPayload | NO | String | The initial payload for the common Onboarding Progress Bar. See [Progress Bar Accessory View](https://github.com/IBM/mac-ibm-notifications/wiki/Pop-up-UI-Accessory-Views) payload for more info. |
 | pages | YES | [[OnboardingPage](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#onboardingpage)] | This array contains all the pages that will be showed in the onboarding workflow |
 
 ### OnboardingPage
