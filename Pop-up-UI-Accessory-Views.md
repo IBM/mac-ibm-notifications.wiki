@@ -134,6 +134,8 @@ The progress bar could also show an indeterminate behaviour, to do so use `/perc
 
 PN: you can pass from an indeterminate behaviour to a determinate one defining a different `/percent` but not the other way around.  
 
+From v3.0.0 only on Onboarding UI it's possible to use `/percent automatic` to let the progress bar advance following the onboarding flow.
+
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_progressbar_done.png" alt="Progress bar example" width="641" height="299">
 
 Example command:  
@@ -215,3 +217,28 @@ Example command:
 
  <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/checklist_3.png" alt="Checklist example radio buttons" width="600" height="323"> 
 </details>
+
+<details>
+ <summary>Datepicker (available from v3.0.0)</summary>
+
+This accessory view displays a date picker to the end user.
+
+Checklist has a mandatory `-accessory_view_payload` parameter as quoted text, which provide the data to be shown.
+
+Payload parameter must contain at least an empty space string (see first example below). 
+It can also contain the following optional control strings:  
+* `/preselection yyyy/MM/dd hh:mm:ss` to pass to the accessory view a preselected date/time;
+* `/title TEXT` which will be shown as title for the checklist;  
+* `/components [ date | time ]` to show only one of the two date/time components. If not defined it will show both;   
+* `/style [ graphical | field | stepper field | compact ]` to change the style of the date picker. If not defined will use the system default;
+
+On the click of the main button the selected date/time is printed before the agent exit (ex. `2023/07/11 12:00:00`) with the same time zone of the device.
+
+Example commands:  
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type datepicker -accessory_view_payload " "`
+
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/datepicker_1.png" alt="Standard datepicker example" width="632" height="296"> 
+ 
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type datepicker -accessory_view_payload "/title Pick a date /preselection 2022/10/10 23:00:00 /style graphical /components date"`
+
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/datepicker_2.png" alt="Graphical datepicker exmaple" width="632" height="420"> 

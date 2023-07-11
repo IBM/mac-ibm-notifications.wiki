@@ -25,6 +25,9 @@ The app will write the result of the selections/inputs made by the user on the v
 | infoSection | NO | [InfoSection](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#infosection) | The info section that will be showed with a click on the info button. |
 | topIcon (from v.2.4.0) | NO | String | The local/remote url to a custom icon that will appear above page's title. |
 | singleChange | NO | BOOL | Set this parameter to `true` if you want the user to not be able to come back to this page once he/she/they clicked on the "Continue" button. |
+| tertiaryButton | NO | [NotificationButton](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#notificationbutton) | A tertiary button that will appear on the bottom left of the page. On the side of the info section if defined. |
+| primaryButtonLabel | NO | String | Custom label for the primary button (Continue). |
+| secondaryButtonLabel | NO | String | Custom label for the secondary button (Back). |
 
 ### Accessory View
 | Key | Mandatory | Type | Note |
@@ -48,8 +51,15 @@ The app will write the result of the selections/inputs made by the user on the v
 | label | YES | String | The label (or first item) of the info field. |
 | description | NO | String | The description (or second item) of the info field. |
 
+### NotificationButton
+| Key | Mandatory | Type | Note |
+| --- | --------- | ---- | ---- |
+| label | YES | String | The label (or first item) of the button. |
+| callToActionType | YES | String | The value could be `link` or `exitlink`. The `exitlink` type will cause the Onboarding UI exit when the button is clicked. |
+| callToActionPayload | YES | String | The URL to be opened. |
+
 ## Example of JSON
-```yaml              
+```json              
 {
    "progressBarPayload":"/percent 0 /top_message Top Message /bottom_message Bottom Message",
    "pages":[

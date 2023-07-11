@@ -189,8 +189,9 @@ The available arguments list varies based on the type of UI you're trying to sho
 
       Value: "text"
 
-      The local or remote URL for a custom icon defined for this pop-up. Despite the name it does accept also base64 encoded images.
+      The local or remote URL for a custom icon defined for this notification. Despite the name it does accept also base64 encoded images and SF Symbol name.
       Remote URL and Base64 images support has been implemented in v2.7.0.
+      SF Symbol support has been implemented in v3.0.0.
 
       Example: -icon_path "~/Icon/Path.png"
 
@@ -233,6 +234,7 @@ The available arguments list varies based on the type of UI you're trying to sho
          - htmlwhitebox: white box with text in html format;
          - dropdown: a drop down style selector;
          - checklist: a list of elements with check boxes;
+         - datepicker: a date and time picker; (available from v3.0.0)
 
       The UI type for the needed accessory view.
 
@@ -255,11 +257,15 @@ The available arguments list varies based on the type of UI you're trying to sho
       - Text with the format "/list ITEM\nITEM\nITEM /selected INT /placeholder TEXT /title TEXT" for [ dropdown ] view type;
       - Text with HTML format for [ html | htmlwhitebox ] view type;
       - Text with the format "/list ITEM\nITEM\nITEM /preselection ITEM_INDEX ITEM_INDEX ITEM_INDEX /required /complete /title TEXT /radio" for [ checklist ] view type.
+      - Text with the format "/title TEXT /preselection DATE WITH FORMAT yyyy-MM-dd hh:mm:ss /style TEXT /components TEXT" for the [ date picker ] view type. 
+        /style value options: [ graphical | field | compact | stepperfield ]
+        /components value options: [ date | time | dateandtime ]
 
       Example 1: -accessory_view_payload "This is the time left: %@" (from v2.1.0)
       Example 2: -accessory_view_payload "/percent 0 /top_message This is the top message /bottom_message This is the bottom message"
       Example 3: -accessory_view_payload "/percent indeterminate /top_message This is the top message /bottom_message This is the bottom message"
       Example 4: -accessory_view_payload "<h1>Hello, world!</h1>this is a line of text<br><br><code>this is a code block<br>this is the second line of a code block</code><br>this is <span style=\"color: #ff0000\">red</span> text".
+      Example 5: -accessory_view_payload "/title Some title /preselection 2023-01-01 13:00:00 /style stepperfield /components date"
 
 </details>
 
@@ -491,6 +497,33 @@ For more details about the available Accessory Views for the Pop-up UI please se
       Example: -hide_title_bar_buttons
 </details>
 
+## Onboarding/Pop-up UI common arguments
+
+<details>
+  <summary> -background_panel (available from v3.0.0) </summary>
+
+      Value: "text"
+
+      If defined will show a background view that will cover all the screens/spaces with the desired style.   
+      Value:
+      - opaque  
+      - translucent  
+
+      Example: -background_panel translucent
+
+</details>
+
+<details>
+  <summary> -unmovable (available from v3.0.0) </summary>
+
+      Value: nil
+
+      Flag that if defined will make the UI unmovable for the user.
+      
+      Example: -unmovable
+
+</details>
+
 ## SystemAlert UI additional arguments
 
 <details>
@@ -524,7 +557,7 @@ For more details about the available Accessory Views for the Pop-up UI please se
 * 4 - Timeout. (available from  v2.0.0)
 * 200 - Untracked success.
 * 201 - Received SigInt.
-* 239 - User dismissed the notification banner/onboarding window.
+* 239 - User dismissed the notification banner/alert/popup/onboarding window (also using cmd+q).
 * 250 - Invalid number of arguments.
 * 255 - Invalid arguments syntax.
 * 260 - Unable to load resources
