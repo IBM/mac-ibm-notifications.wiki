@@ -497,6 +497,17 @@ For more details about the available Accessory Views for the Pop-up UI please se
       Example: -hide_title_bar_buttons
 </details>
 
+<details>
+  <summary> -timeout (available from v3.0.0)</summary>
+
+      Value: integer
+
+      The timeout for the UI. After this amount of seconds the app exit with the related exit code (4).
+
+      Example: -timeout 300
+
+</details>
+
 ## Onboarding/Pop-up UI common arguments
 
 <details>
