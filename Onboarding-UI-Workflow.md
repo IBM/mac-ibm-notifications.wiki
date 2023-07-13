@@ -19,8 +19,8 @@ The app will write the result of the selections/inputs made by the user on the v
 | Key | Mandatory | Type | Note |
 | --- | --------- | ---- | ---- |
 | title | NO* | String | The title of the page |
-| subtitle | NO* | String | The subtitle of the page |
-| body | NO* | String | The body of the page. Supports Markdown format. |
+| subtitle | NO* | String | The subtitle of the page. Supports Markdown format on macOS 12+. |
+| body | NO* | String | The body of the page. Supports Markdown format on macOS 12+. |
 | accessoryViews | NO | [[[Accessory View](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#accessory-view)]] | A matrix of accessory view elements. |
 | infoSection | NO | [InfoSection](https://github.com/IBM/mac-ibm-notifications/wiki/Onboarding-UI-Workflow#infosection) | The info section that will be showed with a click on the info button. |
 | topIcon (from v.2.4.0) | NO | String | The local/remote url to a custom icon that will appear above page's title. |
