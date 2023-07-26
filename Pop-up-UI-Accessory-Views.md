@@ -244,3 +244,20 @@ Example commands:
  <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/datepicker_2.png" alt="Graphical datepicker exmaple" width="632" height="420"> 
 </details>
 
+ <details>
+ <summary>Slideshow (available from v3.1.0)</summary>
+
+This accessory view displays a slideshow of given images.
+
+Slideshow has a mandatory `-accessory_view_payload` parameter as quoted text, which provide the data to be shown.
+
+Payload parameter must contain at least the list of images paths/URLs with the format `/images URL\nURL\nURL` or `/images path\npath\npath` or `/images path\npath\nURL` to make the slideshow to appear. 
+It can also contain the following optional control strings:  
+* `/autoplay` a flag that will start the image scrolling automatically;  
+* `/delay INT` a custom delay to be applied to the images auto scrolling, in seconds. By default it's set to 3 seconds;   
+
+Example commands:  
+`-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type slideshow -accessory_view_payload "/images https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885_1280.jpg\nhttps://cdn.pixabay.com/photo/2015/04/19/08/32/rose-729509_960_720.jpg\nhttps://cdn.pixabay.com/photo/2015/07/05/10/18/tree-832079_960_720.jpg /autoplay /delay 5"`
+
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/slideshow_1.png" alt="Standard datepicker example" width="632" height="532"> 
+</details>
