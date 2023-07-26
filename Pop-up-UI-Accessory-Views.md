@@ -223,7 +223,7 @@ Example command:
 
 This accessory view displays a date picker to the end user.
 
-Checklist has a mandatory `-accessory_view_payload` parameter as quoted text, which provide the data to be shown.
+Datepicker has a mandatory `-accessory_view_payload` parameter as quoted text, which provide the data to be shown.
 
 Payload parameter must contain at least an empty space string (see first example below). 
 It can also contain the following optional control strings:  
@@ -242,3 +242,5 @@ Example commands:
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type datepicker -accessory_view_payload "/title Pick a date /preselection 2022/10/10 23:00:00 /style graphical /components date"`
 
  <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/datepicker_2.png" alt="Graphical datepicker exmaple" width="632" height="420"> 
+</details>
+
