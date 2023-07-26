@@ -222,23 +222,24 @@ The available arguments list varies based on the type of UI you're trying to sho
 <details>
   <summary> -accessory_view_type </summary>
 
-      Value:
+      Value: 
          - whitebox: white box with the text defined in the payload;
          - timer: countdown with the value defined in the payload;
          - image: image from the url/path defined in the payload;
          - video: video from the url/path defined in the payload;
          - progressbar: progress bar with the starting valued defined in the payload;
          - input: input field;
-         - securedinput: secured input field;
+         - secureinput: secure input field;
          - html: text in html format;
          - htmlwhitebox: white box with text in html format;
          - dropdown: a drop down style selector;
          - checklist: a list of elements with check boxes;
          - datepicker: a date and time picker; (available from v3.0.0)
+         - slideshow: a slideshow of multiple images; (available from v3.1.0)
 
       The UI type for the needed accessory view.
 
-      Example: -accessory_view_type text
+      Example: -accessory_view_type whitebox
 
 </details>
 
@@ -246,7 +247,7 @@ The available arguments list varies based on the type of UI you're trying to sho
   <summary> -accessory_view_payload </summary>
 
       Value: "text"
-
+      
       The payload for the accessory view:
       - Text for [ whitebox ] view type;
       - (up to v2.0.0) Seconds for [ timer ] view type;
@@ -260,12 +261,14 @@ The available arguments list varies based on the type of UI you're trying to sho
       - Text with the format "/title TEXT /preselection DATE WITH FORMAT yyyy-MM-dd hh:mm:ss /style TEXT /components TEXT" for the [ date picker ] view type. 
         /style value options: [ graphical | field | compact | stepperfield ]
         /components value options: [ date | time | dateandtime ]
+      - Text with the format "/images URL\nURL\nURL /autoplay /delay INT" for the [ slideshow ] view type/
 
       Example 1: -accessory_view_payload "This is the time left: %@" (from v2.1.0)
       Example 2: -accessory_view_payload "/percent 0 /top_message This is the top message /bottom_message This is the bottom message"
       Example 3: -accessory_view_payload "/percent indeterminate /top_message This is the top message /bottom_message This is the bottom message"
       Example 4: -accessory_view_payload "<h1>Hello, world!</h1>this is a line of text<br><br><code>this is a code block<br>this is the second line of a code block</code><br>this is <span style=\"color: #ff0000\">red</span> text".
       Example 5: -accessory_view_payload "/title Some title /preselection 2023-01-01 13:00:00 /style stepperfield /components date"
+      Example 6: -accessory_view_payload "/images /path/to/image.jpg\nhttps://www.url.to/image.png\nhttps://www.url.to/image.png /autoplay /delay 3"
 
 </details>
 
