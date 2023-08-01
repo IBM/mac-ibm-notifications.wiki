@@ -10,6 +10,7 @@
   * [Archive, sign and notarize the App](https://github.com/IBM/mac-ibm-notifications/wiki/Archive,-sign-and-notarize-the-app)
   * [Rebranding the application](https://github.com/IBM/mac-ibm-notifications/wiki/Rebranding-the-application)
   * [Privacy Policy - Terms & Conditions](https://github.com/IBM/mac-ibm-notifications/wiki/Terms-and-privacy)
+  * [Known Issues & Fixes](https://github.com/IBM/mac-ibm-notifications/wiki/Known-Issues-And-Fixes)
   
 * Deprecated documentation
   * [[OLD] Onboarding UI Workflow - Deprecated](https://github.com/IBM/mac-ibm-notifications/wiki/%5BOLD%5D-Onboarding-UI-Workflow---Deprecated)
