@@ -538,6 +538,17 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
 </details>
 
+<details>
+  <summary> -disable_quit (available from v3.1.0) </summary>
+
+      Value: nil
+
+      If this flag is set, it instructs the agent to disable the CMD+Q effect for the Pop-up/Onboarding UIs.
+      
+      Example: -disable_quit
+
+</details>
+
 ## SystemAlert UI additional arguments
 
 <details>
