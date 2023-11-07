@@ -228,6 +228,8 @@ Datepicker has a mandatory `-accessory_view_payload` parameter as quoted text, w
 Payload parameter must contain at least an empty space string (see first example below). 
 It can also contain the following optional control strings:  
 * `/preselection yyyy/MM/dd hh:mm:ss` to pass to the accessory view a preselected date/time;
+* `/start_date yyyy/MM/dd hh:mm:ss` an optional start date if you need to define a limited date range;
+* `/end_date yyyy/MM/dd hh:mm:ss` an optional end date if you need to define a limited date range;
 * `/title TEXT` which will be shown as title for the checklist;  
 * `/components [ date | time ]` to show only one of the two date/time components. If not defined it will show both;   
 * `/style [ graphical | field | stepper field | compact ]` to change the style of the date picker. If not defined will use the system default;
