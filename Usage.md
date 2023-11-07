@@ -455,6 +455,17 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
 </details>
 
+<details>
+  <summary> -custom_width (available from v3.1.0)</summary>
+
+      Value: integer
+
+      A custom width for the UI.
+
+      Example: -custom_width 300
+
+</details>
+
 ## Banner/Alert UI additional arguments
 
 <details>
