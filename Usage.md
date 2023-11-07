@@ -602,9 +602,9 @@ For more details about the available Accessory Views for the Pop-up UI please se
 * At least one argument between [ -title | -subtitle | -accessory_view_type + -accessory_view_payload ] must be defined to present a [ popup ] UI.
 * [ -payload ] must be defined and is the only argument needed to present an onboarding UI.
 * At least one argument between [ -title | -subtitle ] must be defined to present a banner UI.
-* By default tertiary button on [ popup ] UI type is not destructive. Use [ exitlink ] cta type to trigger a link (optional) and make it destructive for the pop-up.
+* By default tertiary button on [ popup | systemalert ] UI types is not destructive so the user must define a call to action type and payload for it. Use [ exitlink ] cta type to trigger a link (in the cta payload) and make it destructive for the [ popup | systemalert ] UIs. Use [ exitlink ] and no cta payload to make the tertiary button destructive for the [ popup | systemalert ] UIs.
 * In general if a call to action type is defined for a button, must be defined also the related payload. Except for the cta types [ none | exitlink ].
-* If no call to action type defined for a button the default one is [ none ], that simply return the exit code related to the clicked button.
+* If no call to action type defined for the main and secondary buttons the default one is [ none ], that simply return the exit code related to the clicked button.
 
 ## Notes
 * **IBM Notifier** (Mac@IBM Notifications) provides also a configuration mode that let's the admin define some useful default values, please read more about [here](https://github.com/IBM/mac-ibm-notifications/wiki/Configuration-mode).
