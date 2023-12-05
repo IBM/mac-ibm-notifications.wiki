@@ -466,6 +466,17 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
 </details>
 
+<details>
+  <summary> -buttonless (available from v3.1.0)</summary>
+
+      Value: nil
+      
+      Flag that tells the agent to not show any destructive CTA (Button).
+
+      Example: -buttonless
+
+</details>
+
 ## Banner/Alert UI additional arguments
 
 <details>
