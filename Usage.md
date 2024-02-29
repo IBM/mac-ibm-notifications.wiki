@@ -477,6 +477,17 @@ For more details about the available Accessory Views for the Pop-up UI please se
 
 </details>
 
+<details>
+  <summary> -hide_title_bar (available from v3.2.0)</summary>
+
+      Value: nil
+      
+      Flag that tells the agent to not show the title bar.
+
+      Example: -hide_title_bar
+
+</details>
+
 ## Banner/Alert UI additional arguments
 
 <details>
