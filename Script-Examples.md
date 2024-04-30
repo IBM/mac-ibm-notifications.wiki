@@ -55,59 +55,60 @@ echo "$RESPONSE"
 
 **Python**
 ```
-#!/usr/bin/env python2.7
+#!/usr/bin/env python3
 
 # Put the rest of your python libraries below this list if required
 import subprocess
 from SystemConfiguration import SCDynamicStoreCopyConsoleUser
 
-# IBM Notifier binary paths
-NA_PATH = '/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier'
+# IBM Notifier binary path
+NA_PATH = "/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier"
 
 # Variables for the popup notification for ease of customization
-WINDOWTYPE = 'popup'
+WINDOWTYPE = "popup"
 BAR_TITLE = "My Organization's Notification"
-TITLE = 'Enter App Specific Title Here'
-TIMEOUT = '' # leave empty for no notification time
-BUTTON_1 = 'OK'
-BUTTON_2 = 'Cancel'
-SUBTITLE = 'Enter popup information here. \n\nThis can be whatever you want.'
+TITLE = "Enter App Specific Title Here"
+TIMEOUT = ""  # leave empty for no notification time
+BUTTON_1 = "OK"
+BUTTON_2 = "Cancel"
+SUBTITLE = "Enter popup information here. \n\nThis can be whatever you want."
 
-'''### FUNCTIONS ###'''
+"""### FUNCTIONS ###"""
 
 def prompt_user(two_button):
-    '''This will call the IBM Notifier Agent
-       USAGE: prompt_user('1') for two buttons, otherwise just prompt_user('') for one'''
-    nota = [NA_PATH,
-                '-type', WINDOWTYPE,
-                '-bar_title', BAR_TITLE,
-                '-title', TITLE,
-                '-subtitle', SUBTITLE,
-                '-timeout', TIMEOUT,
-                '-main_button_label', BUTTON_1,
-                '-always_on_top']
+    """This will call the IBM Notifier Agent
+    USAGE: prompt_user('1') for two buttons, otherwise just prompt_user('') for one"""
+    nota = [
+        NA_PATH,
+        "-type", WINDOWTYPE,
+        "-bar_title", BAR_TITLE,
+        "-title", TITLE,
+        "-subtitle", SUBTITLE,
+        "-timeout", TIMEOUT,
+        "-main_button_label", BUTTON_1,
+        "-always_on_top",
+    ]
 
-    if two_button <> '':
-        sec_button = ['-secondary_button_label', BUTTON_2]
-        temp_list = nota[:len(nota) - 1] + sec_button + nota[len(nota) - 1:]
+    if two_button != "":
+        sec_button = ["-secondary_button_label", BUTTON_2]
+        temp_list = nota[: len(nota) - 1] + sec_button + nota[len(nota) - 1 :]
         nota = temp_list
 
-    proc = subprocess.Popen(nota, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    proc.communicate()[0]
+    proc = subprocess.run(nota, check=False)
     return proc.returncode
 
-'''### END FUNCTIONS ###'''
-
+"""### END FUNCTIONS ###"""
 
 if __name__ == "__main__":
     # Example 1 button prompt
-    BUT_RESP = prompt_user('')
-    print BUT_RESP
+    BUT_RESP = prompt_user("")
+    print(BUT_RESP)
 
     # Example 2 button prompt
-    BUT_RESP = prompt_user('1')
-    print BUT_RESP
+    BUT_RESP = prompt_user("1")
+    print(BUT_RESP)
 ```
+Thanks @homebysix (Elliot Jordan) for this!
 
 ### Custom Pop-up Dialog Box with Embedded Picture
 
@@ -275,4 +276,62 @@ prompt_user() {
 
 RESPONSE=$(prompt_user)
 echo "$RESPONSE"
+```
+
+### Legacy Scripts (Unsupported)
+
+**Python**
+```
+#!/usr/bin/env python2.7
+
+# Put the rest of your python libraries below this list if required
+import subprocess
+from SystemConfiguration import SCDynamicStoreCopyConsoleUser
+
+# IBM Notifier binary paths
+NA_PATH = '/Applications/IBM Notifier.app/Contents/MacOS/IBM Notifier'
+
+# Variables for the popup notification for ease of customization
+WINDOWTYPE = 'popup'
+BAR_TITLE = "My Organization's Notification"
+TITLE = 'Enter App Specific Title Here'
+TIMEOUT = '' # leave empty for no notification time
+BUTTON_1 = 'OK'
+BUTTON_2 = 'Cancel'
+SUBTITLE = 'Enter popup information here. \n\nThis can be whatever you want.'
+
+'''### FUNCTIONS ###'''
+
+def prompt_user(two_button):
+    '''This will call the IBM Notifier Agent
+       USAGE: prompt_user('1') for two buttons, otherwise just prompt_user('') for one'''
+    nota = [NA_PATH,
+                '-type', WINDOWTYPE,
+                '-bar_title', BAR_TITLE,
+                '-title', TITLE,
+                '-subtitle', SUBTITLE,
+                '-timeout', TIMEOUT,
+                '-main_button_label', BUTTON_1,
+                '-always_on_top']
+
+    if two_button <> '':
+        sec_button = ['-secondary_button_label', BUTTON_2]
+        temp_list = nota[:len(nota) - 1] + sec_button + nota[len(nota) - 1:]
+        nota = temp_list
+
+    proc = subprocess.Popen(nota, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    proc.communicate()[0]
+    return proc.returncode
+
+'''### END FUNCTIONS ###'''
+
+
+if __name__ == "__main__":
+    # Example 1 button prompt
+    BUT_RESP = prompt_user('')
+    print BUT_RESP
+
+    # Example 2 button prompt
+    BUT_RESP = prompt_user('1')
+    print BUT_RESP
 ```
