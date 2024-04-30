@@ -108,7 +108,7 @@ if __name__ == "__main__":
     BUT_RESP = prompt_user("1")
     print(BUT_RESP)
 ```
-Thanks @homebysix (Elliot Jordan) for this!
+Thanks [@homebysix](https://github.com/homebysix) (Elliot Jordan) for this!
 
 ### Custom Pop-up Dialog Box with Embedded Picture
 
