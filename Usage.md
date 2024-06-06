@@ -273,18 +273,42 @@ The available arguments list varies based on the type of UI you're trying to sho
 </details>
 
 <details>
-  <summary> -secondary_accessory_view_type (available from v2.3.0)</summary>
+  <summary> -secondary_accessory_view_type (deprecated in v3.2.0)</summary>
 
       Same as for the -accessory_view_type argument.
 
 </details>
 
 <details>
-  <summary> -secondary_accessory_view_payload (available from v2.3.0)</summary>
+  <summary> -secondary_accessory_view_payload (deprecated in v3.2.0)</summary>
 
       Value: "text"
       
       Same as for the -accessory_view_payload argument.
+
+</details>
+
+<details>
+  <summary> -accessory_view_type_N (available from v3.2.0)</summary>
+
+      Value: Same as for the -accessory_view_type argument. 
+      
+      The tool support multiple accessory views on each [ popup ].
+      
+      Example 1: accessory_view_type_1 image;      
+      Example 2: accessory_view_type_2 dropdown;
+
+</details>
+
+<details>
+  <summary> -accessory_view_payload_N (available from v3.2.0)</summary>
+
+      Value: Same as for the -accessory_view_payload argument.
+
+      The tool support multiple accessory views on each [ popup ].
+      
+      Example 1: accessory_view_payload_1 "path/or/URL/to/file"      
+      Example 2: accessory_view_payload_2 "/list One\nTwo\nThree"
 
 </details>
 
@@ -627,6 +651,7 @@ For more details about the available Accessory Views for the Pop-up UI please se
 * By default tertiary button on [ popup | systemalert ] UI types is not destructive so the user must define a call to action type and payload for it. Use [ exitlink ] cta type to trigger a link (in the cta payload) and make it destructive for the [ popup | systemalert ] UIs. Use [ exitlink ] and no cta payload to make the tertiary button destructive for the [ popup | systemalert ] UIs.
 * In general if a call to action type is defined for a button, must be defined also the related payload. Except for the cta types [ none | exitlink ].
 * If no call to action type defined for the main and secondary buttons the default one is [ none ], that simply return the exit code related to the clicked button.
+* To setup multiple accessory views on the [ popup ] UI use "-accessory_view_type_N" and "-accessory_view_payload_N" where N is an integer number that goes from 1 to 100. Use only sequential integers (CORRECT: 1, 2 ,3, 4, ... | WRONG: 1, 3, 5, 6, ...).
 
 ## Notes
 * **IBM Notifier** (Mac@IBM Notifications) provides also a configuration mode that let's the admin define some useful default values, please read more about [here](https://github.com/IBM/mac-ibm-notifications/wiki/Configuration-mode).
