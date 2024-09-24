@@ -93,7 +93,7 @@ Example command:
 </details>
 
 <details>
- <summary>Secured input</summary>
+ <summary>Secure input</summary>
  <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_secured_input.png" alt="Secured input example" width="641" height="278">
 
 To display a secure input style pop-up pass `-accessory_view_type secureinput` parameter.
@@ -134,7 +134,7 @@ The progress bar could also show an indeterminate behaviour, to do so use `/perc
 
 PN: you can pass from an indeterminate behaviour to a determinate one defining a different `/percent` but not the other way around.  
 
-From v3.0.0 only on Onboarding UI it's possible to use `/percent automatic` to let the progress bar advance following the onboarding flow.
+From v3.0.0 only on Onboarding UI it's possible to use `automatic` as "payload" for the `progressBarPayload` JSON key to let the progress bar advance following the onboarding flow.
 
 <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_progressbar_done.png" alt="Progress bar example" width="641" height="299">
 
