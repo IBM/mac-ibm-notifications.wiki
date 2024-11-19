@@ -234,7 +234,7 @@ It can also contain the following optional control strings:
 * `/components [ date | time ]` to show only one of the two date/time components. If not defined it will show both;   
 * `/style [ graphical | field | stepper field | compact ]` to change the style of the date picker. If not defined will use the system default;
 
-On the click of the main button the selected date/time is printed before the agent exit (ex. `2023/07/11 12:00:00`) with the same time zone of the device.
+On the click of the main button the selected date/time is printed before the agent exit (ex. `2023-07-11 12:00:00`) with the same time zone of the device.
 
 Example commands:  
 `-type popup -title "Test title" -subtitle "Test subtitle" -accessory_view_type datepicker -accessory_view_payload " "`
