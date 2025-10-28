@@ -94,7 +94,7 @@ Example command:
 
 <details>
  <summary>Secure input</summary>
- <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_secured_input.png" alt="Secured input example" width="641" height="278">
+ <img src="https://github.com/IBM/mac-ibm-notifications/blob/main/Images/Popup/popup_secure_input.png" alt="Secured input example" width="641" height="278">
 
 To display a secure input style pop-up pass `-accessory_view_type secureinput` parameter.
 
