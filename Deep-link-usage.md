@@ -79,23 +79,6 @@ HEREYOURPUBLICKEY
 ```
 You can find it also [here](https://github.com/IBM/mac-ibm-notifications/blob/main/example%20profiles/IBM%20Notifier%20DeepLink%20Security.mobileconfig).
 
-## How to generate a JWT Token?
-To simplify generating JWTs [here](https://github.com/IBM/mac-ibm-notifications/blob/main/jwt-generator) we provide a small helper tool in Python which you can use to generate fully compliant, production ready JSON Web Tokens. The [README file](https://github.com/IBM/mac-ibm-notifications/blob/main/jwt-generator/README.md) contains detailed description about using it. If you want to just quickly start using secured deep links in IBM Notifier, first make sure you have Python 3 installed on your device and then enter following commands to your terminal once inside of `jwt-generator` folder in the project:    
-
-`pip3 install -r requirements.txt` - it will install required dependencies for JWT Generator  
-
-`./keygen.sh` - it will generate new RS256 key pair (when prompted for a passphrase press enter to skip it)  
-
-
-Now copy the printed public key (including `-----BEGIN PUBLIC KEY-----` and `-----END PUBLIC KEY-----` lines) and use it to share public key as described in [enabling deep link security](https://github.com/IBM/mac-ibm-notifications/wiki/Deep-link-usage/#how-to-enable-deep-link-security-and-share-the-public-key-with-the-agent) section.
-
-From now on you can start generating secured, digitally signed JWTs For IBM Notifier by running:
-
-`./jwtgenerator.py jwtRS256.key`
-
-Each token will be valid for 10 minutes after generation (see [README file](https://github.com/IBM/mac-ibm-notifications/blob/main/jwt-generator/README.md) if you'd like to use different expiration time)
-
-
 ## Example
 This is an example on how to trigger a simple Pop-up with a deep link:   
 `open "ibmnotifier:shownotification?token=THISISATOKEN&type=popup&title=This%20is%20a%20title&subtitle=This%20is%20a%20subtitle"`
